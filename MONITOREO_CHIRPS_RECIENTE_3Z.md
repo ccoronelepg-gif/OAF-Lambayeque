@@ -5,10 +5,10 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 
 ## Periodo y disponibilidad verificada
 
-- Fecha de consulta UTC: 2026-11-24T02:10:52+00:00
-- Ventana de 12 meses calendarios CERRADOS: 2025-11 a 2026-10.
-- Meses con raster descargado y cinco valores revisados: **12**.
-- Meses con raster no disponible/fallido: **0**.
+- Fecha de consulta UTC: 2026-12-01T05:45:45+00:00
+- Ventana de 12 meses calendarios CERRADOS: 2025-12 a 2026-11.
+- Meses con raster descargado y cinco valores revisados: **11**.
+- Meses con raster no disponible/fallido: **1**.
 - Último mes CHIRPS realmente accesible: **2026-10**.
 - Estado de actualización: disponible_para_ventana_consultada.
 - La clasificación final/preliminar exacta del archivo no se afirma hasta consultar su metadato oficial; puede revisarse posteriormente.
@@ -17,7 +17,6 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 
 | Mes | Jayanca | Cayaltí | Reque | Lambayeque | Cueva Blanca |
 |---|---:|---:|---:|---:|---:|
-| 2025-11 | 5.312 | 2.586 | 6.844 | 6.878 | 51.263 |
 | 2025-12 | 0.000 | 0.000 | 0.000 | 0.000 | 3.110 |
 | 2026-01 | 1.852 | 4.695 | 5.619 | 1.600 | 18.557 |
 | 2026-02 | 31.528 | 42.785 | 13.868 | 16.768 | 122.729 |
@@ -32,7 +31,7 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 
 ## Meses no disponibles
 
-No se encontraron faltantes en los doce meses cerrados consultados.
+- **2026-11**: FileNotFoundError: Archivo no publicado HTTP 404 (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif)
 
 ## Condiciones científicas
 
