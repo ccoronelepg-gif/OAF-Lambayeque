@@ -5,33 +5,33 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 
 ## Periodo y disponibilidad verificada
 
-- Fecha de consulta UTC: 2026-12-01T05:45:45+00:00
+- Fecha de consulta UTC: 2026-12-08T04:21:15+00:00
 - Ventana de 12 meses calendarios CERRADOS: 2025-12 a 2026-11.
-- Meses con raster descargado y cinco valores revisados: **11**.
-- Meses con raster no disponible/fallido: **1**.
-- Último mes CHIRPS realmente accesible: **2026-10**.
-- Estado de actualización: disponible_para_ventana_consultada.
+- Meses con raster descargado y cinco valores revisados: **0**.
+- Meses con raster no disponible/fallido: **12**.
+- Último mes CHIRPS realmente accesible: **ninguno**.
+- Estado de actualización: sin_datos.
 - La clasificación final/preliminar exacta del archivo no se afirma hasta consultar su metadato oficial; puede revisarse posteriormente.
 
 ## Muestras de cinco puntos por mes
 
 | Mes | Jayanca | Cayaltí | Reque | Lambayeque | Cueva Blanca |
 |---|---:|---:|---:|---:|---:|
-| 2025-12 | 0.000 | 0.000 | 0.000 | 0.000 | 3.110 |
-| 2026-01 | 1.852 | 4.695 | 5.619 | 1.600 | 18.557 |
-| 2026-02 | 31.528 | 42.785 | 13.868 | 16.768 | 122.729 |
-| 2026-03 | 15.726 | 5.247 | 2.534 | 1.008 | 84.072 |
-| 2026-04 | 26.913 | 16.191 | 6.072 | 2.276 | 181.427 |
-| 2026-05 | 0.000 | 0.000 | 1.401 | 0.252 | 14.863 |
-| 2026-06 | 0.000 | 0.140 | 0.000 | 0.107 | 0.000 |
-| 2026-07 | 0.000 | 1.299 | 0.225 | 0.458 | 0.000 |
-| 2026-08 | 2.394 | 1.275 | 1.525 | 2.281 | 9.419 |
-| 2026-09 | 0.000 | 0.000 | 0.000 | 0.000 | 13.067 |
-| 2026-10 | 0.000 | 0.000 | 0.000 | 0.000 | 9.584 |
 
 ## Meses no disponibles
 
-- **2026-11**: FileNotFoundError: Archivo no publicado HTTP 404 (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif)
+- **2025-12**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif)
+- **2026-01**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.01.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.01.tif)
+- **2026-02**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.02.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.02.tif)
+- **2026-03**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.03.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.03.tif)
+- **2026-04**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.04.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.04.tif)
+- **2026-05**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.05.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.05.tif)
+- **2026-06**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.06.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.06.tif)
+- **2026-07**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.07.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.07.tif)
+- **2026-08**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.08.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.08.tif)
+- **2026-09**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.09.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.09.tif)
+- **2026-10**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif)
+- **2026-11**: ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif (Caused by ConnectTimeoutEr (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif)
 
 ## Condiciones científicas
 

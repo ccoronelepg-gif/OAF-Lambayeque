@@ -1,141 +1,86 @@
 [
   {
     "mes": "2025-12",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif",
-    "bytes": 4199818,
-    "sha256": "5236fb4c4c7550005d6cd85354bba0317ade8c95fe716706a9901ef039a2f962",
-    "last_modified_http": "Mon, 02 Nov 2026 20:16:35 GMT",
-    "etag_http": "\"6ae8efa3-40158a\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-01",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.01.tif",
-    "bytes": 4237826,
-    "sha256": "043fc3df1f72f2efde2469257317a99ff8b1bee4f65fcd0887b22d61b2094e41",
-    "last_modified_http": "Mon, 02 Nov 2026 20:14:02 GMT",
-    "etag_http": "\"6ae8ef0a-40aa02\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.01.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-02",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.02.tif",
-    "bytes": 4093242,
-    "sha256": "3b6d24e96aef5867c8af505aa607f7c7502e5efb9bbc3d149cf096e4a7ca5dfe",
-    "last_modified_http": "Mon, 02 Nov 2026 20:17:40 GMT",
-    "etag_http": "\"6ae8efe4-3e753a\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.02.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-03",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.03.tif",
-    "bytes": 4123128,
-    "sha256": "b26708ae97d801328bf83d8a3f4c4edd568a268ef23ba45511640ca54a0854f8",
-    "last_modified_http": "Mon, 02 Nov 2026 20:21:26 GMT",
-    "etag_http": "\"6ae8f0c6-3ee9f8\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.03.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-04",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.04.tif",
-    "bytes": 4256882,
-    "sha256": "856f58f113b742cce59ac305fd14bc427259dd72a58485f794a245524c0c529e",
-    "last_modified_http": "Mon, 02 Nov 2026 20:25:13 GMT",
-    "etag_http": "\"6ae8f1a9-40f472\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.04.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-05",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.05.tif",
-    "bytes": 4167628,
-    "sha256": "8f55fbd1e5bc098368534504138edbf4d38811526142c676769994348cf0eeb3",
-    "last_modified_http": "Mon, 02 Nov 2026 20:28:59 GMT",
-    "etag_http": "\"6ae8f28b-3f97cc\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.05.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-06",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.06.tif",
-    "bytes": 4202298,
-    "sha256": "4a95431161f27803fc53c4f453afe981f443c22d54e372733cf41cb36d2b6c6c",
-    "last_modified_http": "Mon, 02 Nov 2026 20:32:48 GMT",
-    "etag_http": "\"6ae8f370-401f3a\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.06.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-07",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.07.tif",
-    "bytes": 4178294,
-    "sha256": "862700cf8941cb6024c3680c25edad2987e88e83ec2a6fccf0de709272baac59",
-    "last_modified_http": "Mon, 02 Nov 2026 20:36:45 GMT",
-    "etag_http": "\"6ae8f45d-3fc176\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.07.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-08",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.08.tif",
-    "bytes": 4360508,
-    "sha256": "58e3847b5d197862ad99f4c729acc3b5f2d823ffb491394b2484eefe74cb00b6",
-    "last_modified_http": "Mon, 02 Nov 2026 20:40:40 GMT",
-    "etag_http": "\"6ae8f548-42893c\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.08.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-09",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.09.tif",
-    "bytes": 4307896,
-    "sha256": "9b04678b708260994f6d2f8f9179db40ad496a3b99748834d826dd6bb6ae392e",
-    "last_modified_http": "Mon, 02 Nov 2026 20:44:44 GMT",
-    "etag_http": "\"6ae8f63c-41bbb8\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.09.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-10",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif",
-    "bytes": 4207262,
-    "sha256": "75afb329c5c673a607298d7400b38f8edac0b98febbab9929d56c7cc029f190f",
-    "last_modified_http": "Fri, 13 Nov 2026 20:19:49 GMT",
-    "etag_http": "\"6af770e5-40329e\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif (Caused by ConnectTimeoutEr"
   },
   {
     "mes": "2026-11",
     "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif",
     "estaciones_extraidas": 0,
-    "error": "FileNotFoundError: Archivo no publicado HTTP 404"
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif (Caused by ConnectTimeoutEr"
   }
 ]
