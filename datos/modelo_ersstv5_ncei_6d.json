@@ -1,6 +1,6 @@
 {
   "fase": "6D",
-  "fecha_procesamiento_utc": "2026-11-19T14:59:33+00:00",
+  "fecha_procesamiento_utc": "2026-12-13T05:37:13+00:00",
   "fuente": "NOAA NCEI",
   "url_fuente": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.el_nino.dat",
   "producto": "ERSSTv5 Niño 1+2 NOAA NCEI: rebajado 1971-2000 -> 1991-2020 por OAF",
@@ -13,157 +13,157 @@
   "prediccion_actual_disponible": true,
   "desfase_meses": 1,
   "mes_inicial": "1950-01",
-  "mes_ultimo_observado": "2026-10",
-  "ultima_anomalia_ersstv5_c": 4.734,
+  "mes_ultimo_observado": "2026-11",
+  "ultima_anomalia_ersstv5_c": 5.349,
   "promedio_3m_indicativo": {
-    "mes_central": "2026-09",
-    "mes_publicacion_ultimo_dato": "2026-10",
-    "promedio_trimestral_ersstv5_c": 4.294,
+    "mes_central": "2026-10",
+    "mes_publicacion_ultimo_dato": "2026-11",
+    "promedio_trimestral_ersstv5_c": 4.86,
     "es_icen_oficial": false
   },
   "modelos_horizontes": {
     "1": {
       "origen_inicial": "2010-01",
-      "origen_final": "2026-09",
+      "origen_final": "2026-10",
       "metricas": {
         "ar1": {
-          "n": 201,
-          "mae_c": 0.3353,
-          "rmse_c": 0.4216
+          "n": 202,
+          "mae_c": 0.3384,
+          "rmse_c": 0.4259
         },
         "persistencia": {
-          "n": 201,
-          "mae_c": 0.3375,
-          "rmse_c": 0.4161
+          "n": 202,
+          "mae_c": 0.3389,
+          "rmse_c": 0.4172
         },
         "cero": {
-          "n": 201,
-          "mae_c": 0.8575,
-          "rmse_c": 1.1581
+          "n": 202,
+          "mae_c": 0.8803,
+          "rmse_c": 1.2175
         }
       },
       "metricas_ultimos_12": {
         "ar1": {
           "n": 12,
-          "mae_c": 0.5953,
-          "rmse_c": 0.6756
+          "mae_c": 0.6663,
+          "rmse_c": 0.7292
         },
         "persistencia": {
           "n": 12,
-          "mae_c": 0.4629,
-          "rmse_c": 0.5332
+          "mae_c": 0.5054,
+          "rmse_c": 0.5603
         }
       },
-      "habilidad_mae_relativa": 0.0065,
-      "habilidad_ultimos_12": -0.286,
+      "habilidad_mae_relativa": 0.0015,
+      "habilidad_ultimos_12": -0.3184,
       "intervalo_bootstrap_skill_95": [
-        -0.0146,
+        -0.019,
         0.0575
       ],
       "mejora_consistente_demostrada": false,
       "patron_retrospectivo_favorable": false,
       "validacion_prospectiva": false,
-      "pronostico_ar1_c": 4.388,
-      "pronostico_persistencia_c": 4.734,
-      "mes_objetivo": "2026-11"
+      "pronostico_ar1_c": 4.985,
+      "pronostico_persistencia_c": 5.349,
+      "mes_objetivo": "2026-12"
     },
     "2": {
+      "origen_inicial": "2010-01",
+      "origen_final": "2026-09",
+      "metricas": {
+        "ar1": {
+          "n": 201,
+          "mae_c": 0.4987,
+          "rmse_c": 0.664
+        },
+        "persistencia": {
+          "n": 201,
+          "mae_c": 0.5161,
+          "rmse_c": 0.6575
+        },
+        "cero": {
+          "n": 201,
+          "mae_c": 0.8838,
+          "rmse_c": 1.2205
+        }
+      },
+      "metricas_ultimos_12": {
+        "ar1": {
+          "n": 12,
+          "mae_c": 1.2099,
+          "rmse_c": 1.3325
+        },
+        "persistencia": {
+          "n": 12,
+          "mae_c": 0.9621,
+          "rmse_c": 1.0462
+        }
+      },
+      "habilidad_mae_relativa": 0.0337,
+      "habilidad_ultimos_12": -0.2576,
+      "intervalo_bootstrap_skill_95": [
+        0.0083,
+        0.1066
+      ],
+      "mejora_consistente_demostrada": false,
+      "patron_retrospectivo_favorable": false,
+      "validacion_prospectiva": false,
+      "pronostico_ar1_c": 4.645,
+      "pronostico_persistencia_c": 5.349,
+      "mes_objetivo": "2027-01"
+    },
+    "3": {
       "origen_inicial": "2010-01",
       "origen_final": "2026-08",
       "metricas": {
         "ar1": {
           "n": 200,
-          "mae_c": 0.4921,
-          "rmse_c": 0.6533
+          "mae_c": 0.6319,
+          "rmse_c": 0.8442
         },
         "persistencia": {
           "n": 200,
-          "mae_c": 0.5127,
-          "rmse_c": 0.6539
+          "mae_c": 0.6763,
+          "rmse_c": 0.8523
         },
         "cero": {
           "n": 200,
-          "mae_c": 0.8608,
-          "rmse_c": 1.1609
+          "mae_c": 0.8874,
+          "rmse_c": 1.2235
         }
       },
       "metricas_ultimos_12": {
         "ar1": {
           "n": 12,
-          "mae_c": 1.0636,
-          "rmse_c": 1.2261
+          "mae_c": 1.6207,
+          "rmse_c": 1.8229
         },
         "persistencia": {
           "n": 12,
-          "mae_c": 0.8663,
-          "rmse_c": 0.9901
+          "mae_c": 1.3404,
+          "rmse_c": 1.4781
         }
       },
-      "habilidad_mae_relativa": 0.0402,
-      "habilidad_ultimos_12": -0.2278,
+      "habilidad_mae_relativa": 0.0657,
+      "habilidad_ultimos_12": -0.2091,
       "intervalo_bootstrap_skill_95": [
-        0.0163,
-        0.1104
+        0.0313,
+        0.1521
       ],
       "mejora_consistente_demostrada": false,
       "patron_retrospectivo_favorable": false,
       "validacion_prospectiva": false,
-      "pronostico_ar1_c": 4.067,
-      "pronostico_persistencia_c": 4.734,
-      "mes_objetivo": "2026-12"
-    },
-    "3": {
-      "origen_inicial": "2010-01",
-      "origen_final": "2026-07",
-      "metricas": {
-        "ar1": {
-          "n": 199,
-          "mae_c": 0.6223,
-          "rmse_c": 0.827
-        },
-        "persistencia": {
-          "n": 199,
-          "mae_c": 0.6712,
-          "rmse_c": 0.846
-        },
-        "cero": {
-          "n": 199,
-          "mae_c": 0.8643,
-          "rmse_c": 1.1638
-        }
-      },
-      "metricas_ultimos_12": {
-        "ar1": {
-          "n": 12,
-          "mae_c": 1.4449,
-          "rmse_c": 1.6737
-        },
-        "persistencia": {
-          "n": 12,
-          "mae_c": 1.2408,
-          "rmse_c": 1.4023
-        }
-      },
-      "habilidad_mae_relativa": 0.0729,
-      "habilidad_ultimos_12": -0.1645,
-      "intervalo_bootstrap_skill_95": [
-        0.0337,
-        0.1527
-      ],
-      "mejora_consistente_demostrada": false,
-      "patron_retrospectivo_favorable": false,
-      "validacion_prospectiva": false,
-      "pronostico_ar1_c": 3.769,
-      "pronostico_persistencia_c": 4.734,
-      "mes_objetivo": "2027-01"
+      "pronostico_ar1_c": 4.328,
+      "pronostico_persistencia_c": 5.349,
+      "mes_objetivo": "2027-02"
     }
   },
   "comparacion_oisst": {
     "estado": "comparacion_exploratoria_no_validacion",
     "meses_comunes": 538,
-    "mae_entre_productos_c": 0.2072,
+    "mae_entre_productos_c": 0.2069,
     "ultimo_mes_comun": "2026-10",
-    "diferencia_ultimo_mes_c": -0.516,
+    "diferencia_ultimo_mes_c": -0.306,
     "nota": "Diferencias entre productos no son error de predicción ni validación instrumental"
   },
   "advertencias": [
