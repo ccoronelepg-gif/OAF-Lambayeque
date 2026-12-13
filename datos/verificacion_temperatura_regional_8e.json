@@ -1,15 +1,15 @@
 {
   "fase": "8E",
   "estado": "con_comparaciones_prospectivas_experimentales",
-  "generado_utc": "2026-11-27T01:03:40+00:00",
-  "numero_emisiones_originales": 2,
-  "pronosticos_originales_archivados": 24,
-  "pronosticos_anteriores_al_mes": 16,
-  "estimaciones_intramensuales": 8,
-  "pronosticos_comparados": 4,
-  "comparados_realmente_previos_al_mes": 0,
+  "generado_utc": "2026-12-13T06:55:05+00:00",
+  "numero_emisiones_originales": 3,
+  "pronosticos_originales_archivados": 36,
+  "pronosticos_anteriores_al_mes": 24,
+  "estimaciones_intramensuales": 12,
+  "pronosticos_comparados": 12,
+  "comparados_realmente_previos_al_mes": 4,
   "primera_verificacion_posible": "2026-11-10",
-  "ultima_emision": "2026-10",
+  "ultima_emision": "2026-11",
   "mae_previo_por_localidad_horizonte": {
     "Chiclayo": {
       "1": {
@@ -19,9 +19,9 @@
         "habilidad_comprobada": false
       },
       "2": {
-        "n": 0,
-        "mae_local_c": null,
-        "mae_nino_t300_c": null,
+        "n": 1,
+        "mae_local_c": 2.98541,
+        "mae_nino_t300_c": 2.55458,
         "habilidad_comprobada": false
       },
       "3": {
@@ -39,9 +39,9 @@
         "habilidad_comprobada": false
       },
       "2": {
-        "n": 0,
-        "mae_local_c": null,
-        "mae_nino_t300_c": null,
+        "n": 1,
+        "mae_local_c": 1.3886,
+        "mae_nino_t300_c": 0.93526,
         "habilidad_comprobada": false
       },
       "3": {
@@ -59,9 +59,9 @@
         "habilidad_comprobada": false
       },
       "2": {
-        "n": 0,
-        "mae_local_c": null,
-        "mae_nino_t300_c": null,
+        "n": 1,
+        "mae_local_c": 1.42487,
+        "mae_nino_t300_c": 1.06398,
         "habilidad_comprobada": false
       },
       "3": {
@@ -79,9 +79,9 @@
         "habilidad_comprobada": false
       },
       "2": {
-        "n": 0,
-        "mae_local_c": null,
-        "mae_nino_t300_c": null,
+        "n": 1,
+        "mae_local_c": 1.08902,
+        "mae_nino_t300_c": 0.72144,
         "habilidad_comprobada": false
       },
       "3": {
