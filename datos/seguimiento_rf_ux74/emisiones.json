@@ -633,7 +633,73 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.406,
+              "mae_tmax_c": 0.82
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.371,
+              "mae_tmax_c": 1.529
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.491,
+              "mae_tmax_c": 0.929
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.214,
+              "mae_tmax_c": 2.014
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.677,
+              "mae_tmax_c": 0.954
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.057,
+              "mae_tmax_c": 0.814
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.673,
+              "mae_tmax_c": 1.293
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.257,
+              "mae_tmax_c": 1.629
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -1285,7 +1351,73 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.934,
+              "mae_tmax_c": 1.051
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.086,
+              "mae_tmax_c": 1.971
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.079,
+              "mae_tmax_c": 0.924
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.614,
+              "mae_tmax_c": 2.571
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.321,
+              "mae_tmax_c": 0.963
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.443,
+              "mae_tmax_c": 1.529
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.867,
+              "mae_tmax_c": 1.441
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.986,
+              "mae_tmax_c": 2.486
+            },
+            "era5_climatologia": null,
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -2070,7 +2202,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.897,
+              "mae_tmax_c": 1.376
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.086,
+              "mae_tmax_c": 1.443
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.152,
+              "mae_tmax_c": 5.475
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.107,
+              "mae_tmax_c": 1.244
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.014,
+              "mae_tmax_c": 1.586
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.587,
+              "mae_tmax_c": 3.454
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.144,
+              "mae_tmax_c": 1.097
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.671,
+              "mae_tmax_c": 1.386
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.211,
+              "mae_tmax_c": 2.806
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.219,
+              "mae_tmax_c": 1.533
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.514,
+              "mae_tmax_c": 1.714
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.103,
+              "mae_tmax_c": 3.288
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -2855,7 +3069,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.094,
+              "mae_tmax_c": 1.467
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.343,
+              "mae_tmax_c": 1.586
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.437,
+              "mae_tmax_c": 5.108
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.0,
+              "mae_tmax_c": 1.347
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.829,
+              "mae_tmax_c": 1.886
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.571,
+              "mae_tmax_c": 3.212
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.457,
+              "mae_tmax_c": 1.237
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.6,
+              "mae_tmax_c": 1.443
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.408,
+              "mae_tmax_c": 2.638
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.604,
+              "mae_tmax_c": 1.479
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.971,
+              "mae_tmax_c": 1.643
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.613,
+              "mae_tmax_c": 3.015
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -3640,7 +3936,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.116,
+              "mae_tmax_c": 1.677
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.243,
+              "mae_tmax_c": 1.7
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.423,
+              "mae_tmax_c": 5.309
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.667,
+              "mae_tmax_c": 1.463
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.129,
+              "mae_tmax_c": 1.571
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.644,
+              "mae_tmax_c": 3.466
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.293,
+              "mae_tmax_c": 1.549
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.414,
+              "mae_tmax_c": 1.114
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.392,
+              "mae_tmax_c": 3.068
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.223,
+              "mae_tmax_c": 2.059
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.814,
+              "mae_tmax_c": 1.557
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.747,
+              "mae_tmax_c": 3.311
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -4425,7 +4803,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.964,
+              "mae_tmax_c": 1.704
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.714,
+              "mae_tmax_c": 1.257
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.466,
+              "mae_tmax_c": 5.207
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.587,
+              "mae_tmax_c": 1.403
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.771,
+              "mae_tmax_c": 1.0
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.705,
+              "mae_tmax_c": 3.363
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.107,
+              "mae_tmax_c": 1.906
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.229,
+              "mae_tmax_c": 1.771
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.461,
+              "mae_tmax_c": 3.053
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.996,
+              "mae_tmax_c": 2.259
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.657,
+              "mae_tmax_c": 1.814
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.9,
+              "mae_tmax_c": 3.09
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -5210,7 +5670,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.891,
+              "mae_tmax_c": 1.919
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.757,
+              "mae_tmax_c": 1.357
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.489,
+              "mae_tmax_c": 5.368
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.611,
+              "mae_tmax_c": 1.66
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.986,
+              "mae_tmax_c": 1.343
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.533,
+              "mae_tmax_c": 3.55
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.18,
+              "mae_tmax_c": 2.091
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.686,
+              "mae_tmax_c": 1.257
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.32,
+              "mae_tmax_c": 3.17
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.997,
+              "mae_tmax_c": 2.019
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.0,
+              "mae_tmax_c": 1.471
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.353,
+              "mae_tmax_c": 2.918
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -5995,7 +6537,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.007,
+              "mae_tmax_c": 2.559
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.429,
+              "mae_tmax_c": 1.514
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.469,
+              "mae_tmax_c": 5.994
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.616,
+              "mae_tmax_c": 2.424
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.643,
+              "mae_tmax_c": 0.843
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.953,
+              "mae_tmax_c": 4.06
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.489,
+              "mae_tmax_c": 2.659
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.314,
+              "mae_tmax_c": 1.186
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.845,
+              "mae_tmax_c": 3.538
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.636,
+              "mae_tmax_c": 2.571
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 12.1,
+              "mae_tmax_c": 1.286
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.566,
+              "mae_tmax_c": 3.126
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -6780,7 +7404,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.106,
+              "mae_tmax_c": 2.56
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.871,
+              "mae_tmax_c": 2.071
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.548,
+              "mae_tmax_c": 6.085
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.851,
+              "mae_tmax_c": 2.24
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.457,
+              "mae_tmax_c": 1.9
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.662,
+              "mae_tmax_c": 4.158
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.359,
+              "mae_tmax_c": 2.31
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 13.543,
+              "mae_tmax_c": 1.757
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.875,
+              "mae_tmax_c": 3.449
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.703,
+              "mae_tmax_c": 1.889
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.586,
+              "mae_tmax_c": 1.014
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.881,
+              "mae_tmax_c": 2.789
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -7565,7 +8271,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.597,
+              "mae_tmax_c": 2.043
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.329,
+              "mae_tmax_c": 2.057
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.549,
+              "mae_tmax_c": 5.705
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.84,
+              "mae_tmax_c": 1.991
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.986,
+              "mae_tmax_c": 1.386
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.515,
+              "mae_tmax_c": 3.898
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.014,
+              "mae_tmax_c": 2.276
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.943,
+              "mae_tmax_c": 1.686
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.527,
+              "mae_tmax_c": 3.329
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.001,
+              "mae_tmax_c": 1.32
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 14.4,
+              "mae_tmax_c": 1.114
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.931,
+              "mae_tmax_c": 2.665
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -8218,7 +9006,73 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.663,
+              "mae_tmax_c": 2.163
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.262,
+              "mae_tmax_c": 5.937
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.09,
+              "mae_tmax_c": 2.277
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.702,
+              "mae_tmax_c": 4.12
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.82,
+              "mae_tmax_c": 2.634
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.325,
+              "mae_tmax_c": 3.622
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.027,
+              "mae_tmax_c": 2.11
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.091,
+              "mae_tmax_c": 2.941
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -8871,7 +9725,73 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.627,
+              "mae_tmax_c": 1.943
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.547,
+              "mae_tmax_c": 5.954
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.844,
+              "mae_tmax_c": 1.923
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.768,
+              "mae_tmax_c": 4.171
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.013,
+              "mae_tmax_c": 2.007
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.59,
+              "mae_tmax_c": 3.386
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.2,
+              "mae_tmax_c": 0.99
+            },
+            "open_meteo": null,
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.315,
+              "mae_tmax_c": 2.677
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -9656,7 +10576,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.684,
+              "mae_tmax_c": 1.991
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 1.286,
+              "mae_tmax_c": 1.029
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.519,
+              "mae_tmax_c": 5.774
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.209,
+              "mae_tmax_c": 1.93
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.843,
+              "mae_tmax_c": 1.2
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.823,
+              "mae_tmax_c": 4.051
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.181,
+              "mae_tmax_c": 1.57
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.614,
+              "mae_tmax_c": 1.643
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.626,
+              "mae_tmax_c": 3.209
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.277,
+              "mae_tmax_c": 0.916
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.157,
+              "mae_tmax_c": 1.3
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.139,
+              "mae_tmax_c": 2.616
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -10441,7 +11443,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.947,
+              "mae_tmax_c": 2.186
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.657,
+              "mae_tmax_c": 1.086
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 0.481,
+              "mae_tmax_c": 5.7
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.144,
+              "mae_tmax_c": 2.051
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.514,
+              "mae_tmax_c": 1.443
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.766,
+              "mae_tmax_c": 3.967
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.284,
+              "mae_tmax_c": 1.737
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.129,
+              "mae_tmax_c": 1.729
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.758,
+              "mae_tmax_c": 3.012
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 9.246,
+              "mae_tmax_c": 1.021
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.443,
+              "mae_tmax_c": 1.357
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.062,
+              "mae_tmax_c": 2.508
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -11226,7 +12310,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.911,
+              "mae_tmax_c": 1.593
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.129,
+              "mae_tmax_c": 0.843
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 2.847,
+              "mae_tmax_c": 5.4
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.701,
+              "mae_tmax_c": 1.474
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 8.643,
+              "mae_tmax_c": 1.357
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 12.352,
+              "mae_tmax_c": 3.803
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 14.033,
+              "mae_tmax_c": 0.939
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.529,
+              "mae_tmax_c": 1.514
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 14.598,
+              "mae_tmax_c": 2.866
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.45,
+              "mae_tmax_c": 0.771
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.0,
+              "mae_tmax_c": 1.557
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 12.272,
+              "mae_tmax_c": 2.433
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -12011,7 +13177,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.966,
+              "mae_tmax_c": 1.18
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.086,
+              "mae_tmax_c": 0.843
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.929,
+              "mae_tmax_c": 4.621
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 13.881,
+              "mae_tmax_c": 1.069
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 13.057,
+              "mae_tmax_c": 2.271
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 15.505,
+              "mae_tmax_c": 3.236
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.879,
+              "mae_tmax_c": 0.841
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 14.157,
+              "mae_tmax_c": 1.714
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 18.777,
+              "mae_tmax_c": 2.391
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 11.846,
+              "mae_tmax_c": 0.74
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 10.457,
+              "mae_tmax_c": 1.657
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 12.663,
+              "mae_tmax_c": 2.116
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -12796,7 +14044,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.007,
+              "mae_tmax_c": 1.473
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.286,
+              "mae_tmax_c": 0.857
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.155,
+              "mae_tmax_c": 4.621
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 20.384,
+              "mae_tmax_c": 1.734
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 19.443,
+              "mae_tmax_c": 1.643
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 21.4,
+              "mae_tmax_c": 3.18
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 26.939,
+              "mae_tmax_c": 1.233
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 26.914,
+              "mae_tmax_c": 1.086
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 27.642,
+              "mae_tmax_c": 2.171
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 16.574,
+              "mae_tmax_c": 0.769
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 16.7,
+              "mae_tmax_c": 1.114
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.835,
+              "mae_tmax_c": 1.971
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -13581,7 +14911,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.076,
+              "mae_tmax_c": 1.446
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.929,
+              "mae_tmax_c": 0.543
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.187,
+              "mae_tmax_c": 4.61
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.783,
+              "mae_tmax_c": 1.386
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.557,
+              "mae_tmax_c": 1.386
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 18.935,
+              "mae_tmax_c": 3.114
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 23.766,
+              "mae_tmax_c": 0.546
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 19.257,
+              "mae_tmax_c": 1.3
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 24.89,
+              "mae_tmax_c": 1.881
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 13.153,
+              "mae_tmax_c": 0.553
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 15.743,
+              "mae_tmax_c": 1.657
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 14.173,
+              "mae_tmax_c": 1.713
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -14366,7 +15778,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.627,
+              "mae_tmax_c": 1.41
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.786,
+              "mae_tmax_c": 1.3
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.051,
+              "mae_tmax_c": 3.756
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 29.101,
+              "mae_tmax_c": 1.093
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 30.371,
+              "mae_tmax_c": 1.286
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 30.157,
+              "mae_tmax_c": 2.295
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 39.924,
+              "mae_tmax_c": 1.133
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 42.486,
+              "mae_tmax_c": 1.543
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 41.226,
+              "mae_tmax_c": 1.443
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 24.313,
+              "mae_tmax_c": 0.837
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 17.057,
+              "mae_tmax_c": 1.357
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 26.792,
+              "mae_tmax_c": 1.374
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -15151,7 +16645,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 6.894,
+              "mae_tmax_c": 1.267
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.771,
+              "mae_tmax_c": 1.286
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 7.418,
+              "mae_tmax_c": 3.598
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 28.697,
+              "mae_tmax_c": 0.963
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 28.643,
+              "mae_tmax_c": 1.571
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 29.973,
+              "mae_tmax_c": 2.171
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 40.484,
+              "mae_tmax_c": 1.196
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 31.771,
+              "mae_tmax_c": 1.414
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 41.705,
+              "mae_tmax_c": 1.384
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 27.234,
+              "mae_tmax_c": 0.879
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 15.757,
+              "mae_tmax_c": 1.429
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 28.601,
+              "mae_tmax_c": 1.338
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -15936,7 +17512,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.82,
+              "mae_tmax_c": 1.343
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.471,
+              "mae_tmax_c": 1.229
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 5.092,
+              "mae_tmax_c": 3.479
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 25.006,
+              "mae_tmax_c": 0.977
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 24.029,
+              "mae_tmax_c": 1.229
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 27.274,
+              "mae_tmax_c": 2.044
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 36.917,
+              "mae_tmax_c": 1.303
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 28.886,
+              "mae_tmax_c": 1.1
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 38.897,
+              "mae_tmax_c": 1.263
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 24.321,
+              "mae_tmax_c": 0.806
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 12.014,
+              "mae_tmax_c": 1.443
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 26.513,
+              "mae_tmax_c": 1.228
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -16721,7 +18379,89 @@
           21.7
         ]
       },
-      "verificacion_era5": null,
+      "verificacion_era5": {
+        "evaluado_hasta": "2026-12-04",
+        "por_localidad": {
+          "Chiclayo": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.096,
+              "mae_tmax_c": 1.366
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 3.929,
+              "mae_tmax_c": 1.414
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 4.496,
+              "mae_tmax_c": 4.078
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Jayanca": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 23.374,
+              "mae_tmax_c": 0.961
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 20.571,
+              "mae_tmax_c": 1.2
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 26.066,
+              "mae_tmax_c": 2.405
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Motupe": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 35.707,
+              "mae_tmax_c": 1.017
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 24.629,
+              "mae_tmax_c": 1.3
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 38.312,
+              "mae_tmax_c": 1.47
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          },
+          "Olmos": {
+            "rf": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 30.86,
+              "mae_tmax_c": 0.674
+            },
+            "open_meteo": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 21.929,
+              "mae_tmax_c": 1.429
+            },
+            "era5_climatologia": {
+              "n_dias": 7,
+              "mae_lluvia_mm": 33.514,
+              "mae_tmax_c": 1.345
+            },
+            "referencia": "ERA5 reanalisis no instrumental",
+            "dias": 7
+          }
+        },
+        "criterio": "as-issued RF y Open-Meteo; climatologia ERA5 historica congelada en emision (UX76 si existe); verificacion posterior ERA5, NO estaciones",
+        "apto_para_alertas": false
+      },
       "evaluacion_instrumental": false,
       "habilitado_operativo": false
     },
@@ -24468,6 +26208,791 @@
             "fecha": "2026-12-18",
             "precipitacion_mm": 2.13613,
             "temperatura_max_c": 30.04968
+          }
+        ],
+        "_periodo": "2021-2025 (media suavizada +/-15 dias; NO normal 30 anos)"
+      },
+      "era5_periodo_referencia": "2021-2025 (media suavizada +/-15 dias; NO normal 30 anos)",
+      "ajuste_2024": {
+        "entrenamiento": "2021-2023",
+        "validacion": "2024",
+        "test_intocable": "2025",
+        "candidatos": [
+          {
+            "config": {
+              "n_estimators": 120,
+              "max_depth": 14,
+              "min_samples_leaf": 7
+            },
+            "mae_lluvia_2024": 1.3418,
+            "mae_tmax_2024": 0.8848
+          },
+          {
+            "config": {
+              "n_estimators": 160,
+              "max_depth": 10,
+              "min_samples_leaf": 12
+            },
+            "mae_lluvia_2024": 1.3207,
+            "mae_tmax_2024": 0.8809
+          },
+          {
+            "config": {
+              "n_estimators": 180,
+              "max_depth": 16,
+              "min_samples_leaf": 5
+            },
+            "mae_lluvia_2024": 1.344,
+            "mae_tmax_2024": 0.8871
+          }
+        ],
+        "mejor_lluvia": {
+          "n_estimators": 160,
+          "max_depth": 10,
+          "min_samples_leaf": 12
+        },
+        "mejor_temperatura": {
+          "n_estimators": 160,
+          "max_depth": 10,
+          "min_samples_leaf": 12
+        }
+      },
+      "resumen_backtest": {
+        "lluvia_mae_rf_mm": [
+          3.61,
+          2.73,
+          2.66,
+          1.23,
+          1.63,
+          2.9,
+          1.76
+        ],
+        "lluvia_mae_climatologia_mm": [
+          3.28,
+          2.21,
+          2.04,
+          1.49,
+          1.73,
+          2.82,
+          1.8
+        ],
+        "tmax_mae_rf_c": [
+          0.92,
+          1.3,
+          1.44,
+          1.11,
+          0.75,
+          1.04,
+          0.92
+        ],
+        "tmax_mae_climatologia_c": [
+          0.72,
+          1.07,
+          1.31,
+          0.9,
+          0.7,
+          1.0,
+          0.95
+        ],
+        "mensual_lluvia_mae_rf_mm": [
+          27.36,
+          44.96,
+          110.5,
+          99.92,
+          15.33,
+          24.18
+        ],
+        "mensual_lluvia_mae_climatologia_mm": [
+          22.53,
+          54.72,
+          61.32,
+          81.92,
+          12.77,
+          21.7
+        ]
+      },
+      "verificacion_era5": null,
+      "evaluacion_instrumental": false,
+      "habilitado_operativo": false
+    },
+    {
+      "fecha_local": "2026-12-13",
+      "fecha_generacion_utc": "2026-12-13T06:04:45+00:00",
+      "fecha_era5_ultimo_dato": "2026-12-06",
+      "fuente_entrenamiento": "ERA5 - reanalisis por Open-Meteo",
+      "rf_diario": {
+        "Chiclayo": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 1.74,
+            "temperatura_max_c": 30.9
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 2.0,
+            "temperatura_max_c": 30.72
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 2.12,
+            "temperatura_max_c": 30.67
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 2.02,
+            "temperatura_max_c": 30.88
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 1.69,
+            "temperatura_max_c": 31.0
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 1.9,
+            "temperatura_max_c": 30.86
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 2.21,
+            "temperatura_max_c": 30.57
+          }
+        ],
+        "Jayanca": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 9.82,
+            "temperatura_max_c": 30.78
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 7.62,
+            "temperatura_max_c": 30.56
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 9.05,
+            "temperatura_max_c": 30.51
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 8.14,
+            "temperatura_max_c": 30.66
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 5.33,
+            "temperatura_max_c": 30.86
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 8.23,
+            "temperatura_max_c": 30.82
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 8.14,
+            "temperatura_max_c": 30.55
+          }
+        ],
+        "Motupe": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 9.9,
+            "temperatura_max_c": 30.48
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 7.34,
+            "temperatura_max_c": 30.42
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 7.95,
+            "temperatura_max_c": 30.5
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 8.81,
+            "temperatura_max_c": 30.52
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 7.47,
+            "temperatura_max_c": 30.65
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 8.32,
+            "temperatura_max_c": 30.71
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 7.8,
+            "temperatura_max_c": 30.5
+          }
+        ],
+        "Olmos": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 7.81,
+            "temperatura_max_c": 30.71
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 7.38,
+            "temperatura_max_c": 30.51
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 7.73,
+            "temperatura_max_c": 30.46
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 8.92,
+            "temperatura_max_c": 30.54
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 5.73,
+            "temperatura_max_c": 30.65
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 7.04,
+            "temperatura_max_c": 30.7
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 6.18,
+            "temperatura_max_c": 30.53
+          }
+        ]
+      },
+      "rf_mensual": {
+        "Chiclayo": [
+          {
+            "mes": "2026-12",
+            "precipitacion_mm": 19.2,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 1,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-01",
+            "precipitacion_mm": 41.6,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 2,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-02",
+            "precipitacion_mm": 67.8,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 3,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-03",
+            "precipitacion_mm": 49.1,
+            "temperatura_media_c": 26.3,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 4,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-04",
+            "precipitacion_mm": 30.1,
+            "temperatura_media_c": 25.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 5,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-05",
+            "precipitacion_mm": 7.9,
+            "temperatura_media_c": 23.9,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 6,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          }
+        ],
+        "Jayanca": [
+          {
+            "mes": "2026-12",
+            "precipitacion_mm": 25.9,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 1,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-01",
+            "precipitacion_mm": 86.3,
+            "temperatura_media_c": 26.5,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 2,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-02",
+            "precipitacion_mm": 90.2,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 3,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-03",
+            "precipitacion_mm": 89.0,
+            "temperatura_media_c": 26.3,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 4,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-04",
+            "precipitacion_mm": 72.6,
+            "temperatura_media_c": 25.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 5,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-05",
+            "precipitacion_mm": 25.6,
+            "temperatura_media_c": 24.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 6,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          }
+        ],
+        "Motupe": [
+          {
+            "mes": "2026-12",
+            "precipitacion_mm": 26.4,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 1,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-01",
+            "precipitacion_mm": 86.2,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 2,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-02",
+            "precipitacion_mm": 91.7,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 3,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-03",
+            "precipitacion_mm": 89.2,
+            "temperatura_media_c": 26.3,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 4,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-04",
+            "precipitacion_mm": 75.8,
+            "temperatura_media_c": 25.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 5,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-05",
+            "precipitacion_mm": 25.6,
+            "temperatura_media_c": 24.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 6,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          }
+        ],
+        "Olmos": [
+          {
+            "mes": "2026-12",
+            "precipitacion_mm": 26.6,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 1,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-01",
+            "precipitacion_mm": 84.0,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 2,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-02",
+            "precipitacion_mm": 91.7,
+            "temperatura_media_c": 26.6,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 3,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-03",
+            "precipitacion_mm": 87.7,
+            "temperatura_media_c": 26.3,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 4,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-04",
+            "precipitacion_mm": 56.9,
+            "temperatura_media_c": 25.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 5,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          },
+          {
+            "mes": "2027-05",
+            "precipitacion_mm": 24.9,
+            "temperatura_media_c": 24.0,
+            "recursivo": true,
+            "adelanto_desde_ultimo_mes_observado": 6,
+            "horizonte_evaluado_hasta_meses": 6,
+            "requiere_validacion_prospectiva": true
+          }
+        ]
+      },
+      "open_meteo_diario_emitido": {
+        "Chiclayo": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 0.2,
+            "temperatura_max_c": 30.0
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 1.6,
+            "temperatura_max_c": 30.6
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 0.5,
+            "temperatura_max_c": 30.8
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 4.0,
+            "temperatura_max_c": 31.1
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 0.5,
+            "temperatura_max_c": 30.9
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 4.8,
+            "temperatura_max_c": 32.0
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 7.8,
+            "temperatura_max_c": 31.4
+          }
+        ],
+        "Jayanca": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 2.7,
+            "temperatura_max_c": 30.6
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 0.6,
+            "temperatura_max_c": 31.8
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 4.0,
+            "temperatura_max_c": 31.0
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 13.4,
+            "temperatura_max_c": 31.5
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 2.0,
+            "temperatura_max_c": 31.6
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 23.9,
+            "temperatura_max_c": 31.9
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 15.4,
+            "temperatura_max_c": 32.6
+          }
+        ],
+        "Motupe": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 3.9,
+            "temperatura_max_c": 30.3
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 2.9,
+            "temperatura_max_c": 30.0
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 6.6,
+            "temperatura_max_c": 30.2
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 12.9,
+            "temperatura_max_c": 30.2
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 18.0,
+            "temperatura_max_c": 29.7
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 45.6,
+            "temperatura_max_c": 29.5
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 11.6,
+            "temperatura_max_c": 30.7
+          }
+        ],
+        "Olmos": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 2.0,
+            "temperatura_max_c": 29.4
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 0.8,
+            "temperatura_max_c": 29.6
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 2.1,
+            "temperatura_max_c": 29.6
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 4.9,
+            "temperatura_max_c": 30.2
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 22.9,
+            "temperatura_max_c": 30.4
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 39.6,
+            "temperatura_max_c": 29.4
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 6.8,
+            "temperatura_max_c": 30.9
+          }
+        ]
+      },
+      "era5_climatologia_diaria_emitida": {
+        "Chiclayo": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 0.48581,
+            "temperatura_max_c": 28.67355
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 0.49871,
+            "temperatura_max_c": 28.70387
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 0.46774,
+            "temperatura_max_c": 28.73613
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 0.55613,
+            "temperatura_max_c": 28.73484
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 0.59677,
+            "temperatura_max_c": 28.73419
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 0.62129,
+            "temperatura_max_c": 28.77161
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 0.62323,
+            "temperatura_max_c": 28.81806
+          }
+        ],
+        "Jayanca": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 1.83419,
+            "temperatura_max_c": 29.62968
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 1.83226,
+            "temperatura_max_c": 29.64774
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 1.94452,
+            "temperatura_max_c": 29.65806
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 2.18645,
+            "temperatura_max_c": 29.63484
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 2.3271,
+            "temperatura_max_c": 29.61355
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 2.38839,
+            "temperatura_max_c": 29.62581
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 2.3929,
+            "temperatura_max_c": 29.63548
+          }
+        ],
+        "Motupe": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 2.04516,
+            "temperatura_max_c": 29.93032
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 2.03935,
+            "temperatura_max_c": 29.93355
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 2.19806,
+            "temperatura_max_c": 29.93806
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 2.4529,
+            "temperatura_max_c": 29.89419
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 2.62129,
+            "temperatura_max_c": 29.84065
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 2.68323,
+            "temperatura_max_c": 29.82581
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 2.70194,
+            "temperatura_max_c": 29.80194
+          }
+        ],
+        "Olmos": [
+          {
+            "fecha": "2026-12-13",
+            "precipitacion_mm": 1.6929,
+            "temperatura_max_c": 30.15355
+          },
+          {
+            "fecha": "2026-12-14",
+            "precipitacion_mm": 1.73097,
+            "temperatura_max_c": 30.16323
+          },
+          {
+            "fecha": "2026-12-15",
+            "precipitacion_mm": 1.76323,
+            "temperatura_max_c": 30.15484
+          },
+          {
+            "fecha": "2026-12-16",
+            "precipitacion_mm": 1.94516,
+            "temperatura_max_c": 30.12194
+          },
+          {
+            "fecha": "2026-12-17",
+            "precipitacion_mm": 2.05355,
+            "temperatura_max_c": 30.07032
+          },
+          {
+            "fecha": "2026-12-18",
+            "precipitacion_mm": 2.13613,
+            "temperatura_max_c": 30.04968
+          },
+          {
+            "fecha": "2026-12-19",
+            "precipitacion_mm": 2.19613,
+            "temperatura_max_c": 30.02452
           }
         ],
         "_periodo": "2021-2025 (media suavizada +/-15 dias; NO normal 30 anos)"
