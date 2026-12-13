@@ -1,6 +1,6 @@
 {
   "fase": "8B",
-  "generado_utc": "2026-11-27T00:17:01+00:00",
+  "generado_utc": "2026-12-13T06:13:19+00:00",
   "estado": "comparacion_historica_sin_habilidad_operativa",
   "predictores_mes_origen": [
     "soi_estandarizado",
@@ -8,9 +8,9 @@
     "alisios_pacifico_oriental"
   ],
   "inicio_datos_atmosfericos": "1979-01",
-  "origen_ultimo_comun": "2026-10",
-  "mes_ultimo_oceanico": "2026-10",
-  "num_meses_comunes": 574,
+  "origen_ultimo_comun": "2026-11",
+  "mes_ultimo_oceanico": "2026-11",
+  "num_meses_comunes": 575,
   "objetivo": "Anomalía Niño1+2 NOAA NCEI ERSSTv5 reajustada por OAF a 1991-2020; NO ICEN oficial",
   "entrenamiento": "ventana expansiva con solo objetivos cronológicamente disponibles",
   "primer_origen_de_prueba": "2010-01",
@@ -24,174 +24,174 @@
   "cobertura_prediccion_actual": true,
   "predicciones_exploratorias_actuales": {
     "1": {
-      "mes_objetivo": "2026-11",
+      "mes_objetivo": "2026-12",
       "horizonte_meses": 1,
-      "ar1_solo_tsm_c": 4.3094,
-      "tsm_mas_atmosfera_c": 4.4612,
-      "persistencia_c": 4.7337,
+      "ar1_solo_tsm_c": 4.9008,
+      "tsm_mas_atmosfera_c": 5.003,
+      "persistencia_c": 5.3487,
       "emision_prospectiva": false,
       "no_operativo": true
     },
     "2": {
-      "mes_objetivo": "2026-12",
+      "mes_objetivo": "2027-01",
       "horizonte_meses": 2,
-      "ar1_solo_tsm_c": 3.8688,
-      "tsm_mas_atmosfera_c": 4.1548,
-      "persistencia_c": 4.7337,
+      "ar1_solo_tsm_c": 4.4312,
+      "tsm_mas_atmosfera_c": 4.6186,
+      "persistencia_c": 5.3487,
       "emision_prospectiva": false,
       "no_operativo": true
     },
     "3": {
-      "mes_objetivo": "2027-01",
+      "mes_objetivo": "2027-02",
       "horizonte_meses": 3,
-      "ar1_solo_tsm_c": 3.3635,
-      "tsm_mas_atmosfera_c": 3.6458,
-      "persistencia_c": 4.7337,
+      "ar1_solo_tsm_c": 3.8797,
+      "tsm_mas_atmosfera_c": 4.0503,
+      "persistencia_c": 5.3487,
       "emision_prospectiva": false,
       "no_operativo": true
     }
   },
   "resultados_por_horizonte": {
     "1": {
+      "n_origenes_evaluados": 202,
+      "desde": "2010-01",
+      "hasta": "2026-10",
+      "metricas": {
+        "persistencia": {
+          "n": 202,
+          "mae_c": 0.3389,
+          "rmse_c": 0.4172,
+          "sesgo_c": -0.0251
+        },
+        "ar1_solo_tsm": {
+          "n": 202,
+          "mae_c": 0.3407,
+          "rmse_c": 0.4303,
+          "sesgo_c": -0.0396
+        },
+        "tsm_mas_atmosfera": {
+          "n": 202,
+          "mae_c": 0.358,
+          "rmse_c": 0.4624,
+          "sesgo_c": -0.0709
+        }
+      },
+      "ultimos12": {
+        "ar1_solo_tsm": {
+          "n": 12,
+          "mae_c": 0.695,
+          "rmse_c": 0.7627,
+          "sesgo_c": -0.6637
+        },
+        "tsm_mas_atmosfera": {
+          "n": 12,
+          "mae_c": 0.6815,
+          "rmse_c": 0.75,
+          "sesgo_c": -0.6679
+        }
+      },
+      "beneficio_vs_ar1": -0.0508,
+      "beneficio_vs_persistencia": -0.0564,
+      "beneficio_ultimos12_vs_ar1": 0.0194,
+      "intervalo_descriptivo_bloques_12m_95": [
+        -0.1234,
+        0.0052
+      ],
+      "mejora_retrospectiva_robusta_provisional": false,
+      "validacion_prospectiva": false
+    },
+    "2": {
       "n_origenes_evaluados": 201,
       "desde": "2010-01",
       "hasta": "2026-09",
       "metricas": {
         "persistencia": {
           "n": 201,
-          "mae_c": 0.3375,
-          "rmse_c": 0.4161,
-          "sesgo_c": -0.0221
+          "mae_c": 0.5161,
+          "rmse_c": 0.6575,
+          "sesgo_c": -0.0488
         },
         "ar1_solo_tsm": {
           "n": 201,
-          "mae_c": 0.3372,
-          "rmse_c": 0.4252,
-          "sesgo_c": -0.0346
+          "mae_c": 0.5007,
+          "rmse_c": 0.6724,
+          "sesgo_c": -0.0726
         },
         "tsm_mas_atmosfera": {
           "n": 201,
-          "mae_c": 0.3553,
-          "rmse_c": 0.4591,
-          "sesgo_c": -0.0668
+          "mae_c": 0.52,
+          "rmse_c": 0.7136,
+          "sesgo_c": -0.1445
         }
       },
       "ultimos12": {
         "ar1_solo_tsm": {
           "n": 12,
-          "mae_c": 0.6194,
-          "rmse_c": 0.7026,
-          "sesgo_c": -0.565
+          "mae_c": 1.261,
+          "rmse_c": 1.4024,
+          "sesgo_c": -1.2086
         },
         "tsm_mas_atmosfera": {
           "n": 12,
-          "mae_c": 0.6176,
-          "rmse_c": 0.7038,
-          "sesgo_c": -0.5813
+          "mae_c": 1.2857,
+          "rmse_c": 1.3992,
+          "sesgo_c": -1.2447
         }
       },
-      "beneficio_vs_ar1": -0.0537,
-      "beneficio_vs_persistencia": -0.0527,
-      "beneficio_ultimos12_vs_ar1": 0.0029,
+      "beneficio_vs_ar1": -0.0385,
+      "beneficio_vs_persistencia": -0.0076,
+      "beneficio_ultimos12_vs_ar1": -0.0196,
       "intervalo_descriptivo_bloques_12m_95": [
-        -0.1237,
-        0.0001
+        -0.1516,
+        0.0522
       ],
       "mejora_retrospectiva_robusta_provisional": false,
       "validacion_prospectiva": false
     },
-    "2": {
+    "3": {
       "n_origenes_evaluados": 200,
       "desde": "2010-01",
       "hasta": "2026-08",
       "metricas": {
         "persistencia": {
           "n": 200,
-          "mae_c": 0.5127,
-          "rmse_c": 0.6539,
-          "sesgo_c": -0.0432
+          "mae_c": 0.6763,
+          "rmse_c": 0.8523,
+          "sesgo_c": -0.0697
         },
         "ar1_solo_tsm": {
           "n": 200,
-          "mae_c": 0.4932,
-          "rmse_c": 0.6591,
-          "sesgo_c": -0.0629
+          "mae_c": 0.633,
+          "rmse_c": 0.8553,
+          "sesgo_c": -0.0997
         },
         "tsm_mas_atmosfera": {
           "n": 200,
-          "mae_c": 0.5135,
-          "rmse_c": 0.7037,
-          "sesgo_c": -0.1361
+          "mae_c": 0.6508,
+          "rmse_c": 0.9073,
+          "sesgo_c": -0.2062
         }
       },
       "ultimos12": {
         "ar1_solo_tsm": {
           "n": 12,
-          "mae_c": 1.1035,
-          "rmse_c": 1.2787,
-          "sesgo_c": -1.0322
+          "mae_c": 1.6942,
+          "rmse_c": 1.9275,
+          "sesgo_c": -1.6381
         },
         "tsm_mas_atmosfera": {
           "n": 12,
-          "mae_c": 1.1384,
-          "rmse_c": 1.2973,
-          "sesgo_c": -1.0884
+          "mae_c": 1.759,
+          "rmse_c": 1.9685,
+          "sesgo_c": -1.723
         }
       },
-      "beneficio_vs_ar1": -0.0412,
-      "beneficio_vs_persistencia": -0.0016,
-      "beneficio_ultimos12_vs_ar1": -0.0316,
+      "beneficio_vs_ar1": -0.0281,
+      "beneficio_vs_persistencia": 0.0377,
+      "beneficio_ultimos12_vs_ar1": -0.0382,
       "intervalo_descriptivo_bloques_12m_95": [
-        -0.1483,
-        0.0519
-      ],
-      "mejora_retrospectiva_robusta_provisional": false,
-      "validacion_prospectiva": false
-    },
-    "3": {
-      "n_origenes_evaluados": 199,
-      "desde": "2010-01",
-      "hasta": "2026-07",
-      "metricas": {
-        "persistencia": {
-          "n": 199,
-          "mae_c": 0.6712,
-          "rmse_c": 0.846,
-          "sesgo_c": -0.0615
-        },
-        "ar1_solo_tsm": {
-          "n": 199,
-          "mae_c": 0.6217,
-          "rmse_c": 0.833,
-          "sesgo_c": -0.0857
-        },
-        "tsm_mas_atmosfera": {
-          "n": 199,
-          "mae_c": 0.6405,
-          "rmse_c": 0.8894,
-          "sesgo_c": -0.1936
-        }
-      },
-      "ultimos12": {
-        "ar1_solo_tsm": {
-          "n": 12,
-          "mae_c": 1.4943,
-          "rmse_c": 1.7457,
-          "sesgo_c": -1.3591
-        },
-        "tsm_mas_atmosfera": {
-          "n": 12,
-          "mae_c": 1.5575,
-          "rmse_c": 1.811,
-          "sesgo_c": -1.4747
-        }
-      },
-      "beneficio_vs_ar1": -0.0302,
-      "beneficio_vs_persistencia": 0.0457,
-      "beneficio_ultimos12_vs_ar1": -0.0423,
-      "intervalo_descriptivo_bloques_12m_95": [
-        -0.1362,
-        0.0602
+        -0.138,
+        0.0605
       ],
       "mejora_retrospectiva_robusta_provisional": false,
       "validacion_prospectiva": false
