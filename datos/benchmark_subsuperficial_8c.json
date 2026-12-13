@@ -1,6 +1,6 @@
 {
   "fase": "8C",
-  "fecha_procesamiento_utc": "2026-11-27T00:31:47+00:00",
+  "fecha_procesamiento_utc": "2026-12-13T06:22:54+00:00",
   "estado": "evaluacion_temporal_retrospectiva_no_operativa",
   "hipotesis_predefinida": "Si la anomalía T300 y el SOI/vientos retrasados 1 mes aportan habilidad predictiva adicional al SST de origen y su tendencia",
   "base_oceanica": "NOAA NCEI ERSSTv5 Niño1+2 anomalía reconstruida por OAF a 1991-2020",
@@ -16,137 +16,137 @@
   "evaluacion_meses_1_2_3": {
     "1": {
       "n_entrenamiento": 514,
+      "n_prueba": 46,
+      "primer_origen_prueba": "2023-01",
+      "ultimo_origen_prueba": "2026-10",
+      "metricas": {
+        "persistencia_c": {
+          "n": 46,
+          "mae_c": 0.4396,
+          "rmse_c": 0.5214,
+          "sesgo_c": -0.1278
+        },
+        "sst_tendencia_c": {
+          "n": 46,
+          "mae_c": 0.4745,
+          "rmse_c": 0.593,
+          "sesgo_c": -0.2471
+        },
+        "sst_tendencia_t300_c": {
+          "n": 46,
+          "mae_c": 0.4312,
+          "rmse_c": 0.5235,
+          "sesgo_c": -0.197
+        },
+        "sst_tendencia_t300_atmosfera_c": {
+          "n": 46,
+          "mae_c": 0.5069,
+          "rmse_c": 0.6368,
+          "sesgo_c": -0.3442
+        }
+      },
+      "mejora_t300_vs_tendencia": 0.0913,
+      "mejora_t300_y_atmosfera_vs_tendencia": -0.0683,
+      "intervalo_exploratorio_t300_vs_tendencia": [
+        -0.0386,
+        0.1487
+      ],
+      "intervalo_exploratorio_completo_vs_tendencia": [
+        -0.1929,
+        0.0277
+      ],
+      "habilidad_operativa_demostrada": false
+    },
+    "2": {
+      "n_entrenamiento": 513,
       "n_prueba": 45,
       "primer_origen_prueba": "2023-01",
       "ultimo_origen_prueba": "2026-09",
       "metricas": {
         "persistencia_c": {
           "n": 45,
-          "mae_c": 0.4357,
-          "rmse_c": 0.5194,
-          "sesgo_c": -0.117
+          "mae_c": 0.7289,
+          "rmse_c": 0.8833,
+          "sesgo_c": -0.2303
         },
         "sst_tendencia_c": {
           "n": 45,
-          "mae_c": 0.4588,
-          "rmse_c": 0.5737,
-          "sesgo_c": -0.2264
+          "mae_c": 0.7514,
+          "rmse_c": 0.9904,
+          "sesgo_c": -0.4418
         },
         "sst_tendencia_t300_c": {
           "n": 45,
-          "mae_c": 0.4204,
-          "rmse_c": 0.512,
-          "sesgo_c": -0.181
+          "mae_c": 0.6926,
+          "rmse_c": 0.8834,
+          "sesgo_c": -0.3749
         },
         "sst_tendencia_t300_atmosfera_c": {
           "n": 45,
-          "mae_c": 0.4957,
-          "rmse_c": 0.6265,
-          "sesgo_c": -0.3294
+          "mae_c": 0.8184,
+          "rmse_c": 1.0591,
+          "sesgo_c": -0.5885
         }
       },
-      "mejora_t300_vs_tendencia": 0.0837,
-      "mejora_t300_y_atmosfera_vs_tendencia": -0.0804,
+      "mejora_t300_vs_tendencia": 0.0783,
+      "mejora_t300_y_atmosfera_vs_tendencia": -0.0892,
       "intervalo_exploratorio_t300_vs_tendencia": [
-        -0.048,
-        0.1382
+        -0.0592,
+        0.1215
       ],
       "intervalo_exploratorio_completo_vs_tendencia": [
-        -0.195,
-        0.0014
+        -0.2395,
+        -0.0089
       ],
       "habilidad_operativa_demostrada": false
     },
-    "2": {
-      "n_entrenamiento": 513,
+    "3": {
+      "n_entrenamiento": 512,
       "n_prueba": 44,
       "primer_origen_prueba": "2023-01",
       "ultimo_origen_prueba": "2026-08",
       "metricas": {
         "persistencia_c": {
           "n": 44,
-          "mae_c": 0.7187,
-          "rmse_c": 0.8757,
-          "sesgo_c": -0.2087
+          "mae_c": 0.9585,
+          "rmse_c": 1.1657,
+          "sesgo_c": -0.3
         },
         "sst_tendencia_c": {
           "n": 44,
-          "mae_c": 0.7198,
-          "rmse_c": 0.9486,
-          "sesgo_c": -0.4032
+          "mae_c": 0.9633,
+          "rmse_c": 1.2887,
+          "sesgo_c": -0.5906
         },
         "sst_tendencia_t300_c": {
           "n": 44,
-          "mae_c": 0.669,
-          "rmse_c": 0.8547,
-          "sesgo_c": -0.344
+          "mae_c": 0.8967,
+          "rmse_c": 1.1711,
+          "sesgo_c": -0.5202
         },
         "sst_tendencia_t300_atmosfera_c": {
           "n": 44,
-          "mae_c": 0.7939,
-          "rmse_c": 1.0329,
-          "sesgo_c": -0.5587
+          "mae_c": 1.0038,
+          "rmse_c": 1.338,
+          "sesgo_c": -0.7368
         }
       },
-      "mejora_t300_vs_tendencia": 0.0706,
-      "mejora_t300_y_atmosfera_vs_tendencia": -0.1029,
+      "mejora_t300_vs_tendencia": 0.0691,
+      "mejora_t300_y_atmosfera_vs_tendencia": -0.042,
       "intervalo_exploratorio_t300_vs_tendencia": [
-        -0.061,
-        0.1129
+        -0.0505,
+        0.1107
       ],
       "intervalo_exploratorio_completo_vs_tendencia": [
-        -0.2382,
-        -0.0153
-      ],
-      "habilidad_operativa_demostrada": false
-    },
-    "3": {
-      "n_entrenamiento": 512,
-      "n_prueba": 43,
-      "primer_origen_prueba": "2023-01",
-      "ultimo_origen_prueba": "2026-07",
-      "metricas": {
-        "persistencia_c": {
-          "n": 43,
-          "mae_c": 0.9413,
-          "rmse_c": 1.1505,
-          "sesgo_c": -0.2675
-        },
-        "sst_tendencia_c": {
-          "n": 43,
-          "mae_c": 0.9171,
-          "rmse_c": 1.2237,
-          "sesgo_c": -0.5357
-        },
-        "sst_tendencia_t300_c": {
-          "n": 43,
-          "mae_c": 0.8594,
-          "rmse_c": 1.122,
-          "sesgo_c": -0.4742
-        },
-        "sst_tendencia_t300_atmosfera_c": {
-          "n": 43,
-          "mae_c": 0.9671,
-          "rmse_c": 1.2951,
-          "sesgo_c": -0.6939
-        }
-      },
-      "mejora_t300_vs_tendencia": 0.0629,
-      "mejora_t300_y_atmosfera_vs_tendencia": -0.0545,
-      "intervalo_exploratorio_t300_vs_tendencia": [
-        -0.0631,
-        0.109
-      ],
-      "intervalo_exploratorio_completo_vs_tendencia": [
-        -0.1726,
-        0.0652
+        -0.1709,
+        0.057
       ],
       "habilidad_operativa_demostrada": false
     }
   },
   "ultimo_mes_reanalisis_t300": "2026-10",
-  "ultimo_mes_oceanico": "2026-10",
-  "ultimo_origen_con_predictores_retrasados": "2026-10",
+  "ultimo_mes_oceanico": "2026-11",
+  "ultimo_origen_con_predictores_retrasados": "2026-11",
   "se_ha_emitido_pronostico_prospectivo_8c": false,
   "es_icen_oficial": false,
   "es_alerta_enfen": false,
