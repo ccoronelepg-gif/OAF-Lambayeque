@@ -1,15 +1,15 @@
 {
   "fase": "8A",
   "estado": "con_verificaciones_exploratorias",
-  "ultima_actualizacion_utc": "2026-11-26T23:58:26+00:00",
-  "ultima_emision_almacenada": "datos/pronosticos_oceanicos_emitidos/2026-10.json",
-  "ultimo_mes_observado": "2026-10",
-  "numero_emisiones": 2,
-  "pronosticos_archivados": 6,
-  "predicciones_previas_al_inicio_mes": 4,
-  "estimaciones_intramensuales": 2,
-  "predicciones_verificadas": 1,
-  "predicciones_verificadas_previas_al_mes": 0,
+  "ultima_actualizacion_utc": "2026-12-13T06:03:58+00:00",
+  "ultima_emision_almacenada": "datos/pronosticos_oceanicos_emitidos/2026-11.json",
+  "ultimo_mes_observado": "2026-11",
+  "numero_emisiones": 3,
+  "pronosticos_archivados": 9,
+  "predicciones_previas_al_inicio_mes": 6,
+  "estimaciones_intramensuales": 3,
+  "predicciones_verificadas": 3,
+  "predicciones_verificadas_previas_al_mes": 1,
   "primera_fecha_verificacion_posible": "2026-11-10",
   "demora_comprobacion": "No antes del día 10 del mes posterior al mes objetivo y solo cuando NOAA registre un valor finito",
   "estadisticas_por_horizonte_previas_al_mes": [
@@ -23,9 +23,9 @@
     },
     {
       "horizonte_meses": 2,
-      "n_meses_realmente_pronosticados_antes_del_inicio": 0,
-      "mae_ar1_c": null,
-      "mae_persistencia_c": null,
+      "n_meses_realmente_pronosticados_antes_del_inicio": 1,
+      "mae_ar1_c": 1.6047,
+      "mae_persistencia_c": 0.9597,
       "habilidad_prospectiva_demostrada": false,
       "muestra_suficiente_para_evaluacion": false
     },
@@ -40,31 +40,31 @@
   ],
   "ultima_emision_pronosticos": [
     {
-      "mes_objetivo": "2026-11",
+      "mes_objetivo": "2026-12",
       "horizonte_meses": 1,
       "emitido_antes_de_inicio_mes": false,
-      "pronostico_ar1_c": 4.388,
-      "persistencia_c": 4.734,
-      "estado": "mes_aun_no_maduro",
-      "fecha_minima_verificacion": "2026-12-10"
-    },
-    {
-      "mes_objetivo": "2026-12",
-      "horizonte_meses": 2,
-      "emitido_antes_de_inicio_mes": true,
-      "pronostico_ar1_c": 4.067,
-      "persistencia_c": 4.734,
+      "pronostico_ar1_c": 4.985,
+      "persistencia_c": 5.349,
       "estado": "mes_aun_no_maduro",
       "fecha_minima_verificacion": "2027-01-10"
     },
     {
       "mes_objetivo": "2027-01",
-      "horizonte_meses": 3,
+      "horizonte_meses": 2,
       "emitido_antes_de_inicio_mes": true,
-      "pronostico_ar1_c": 3.769,
-      "persistencia_c": 4.734,
+      "pronostico_ar1_c": 4.645,
+      "persistencia_c": 5.349,
       "estado": "mes_aun_no_maduro",
       "fecha_minima_verificacion": "2027-02-10"
+    },
+    {
+      "mes_objetivo": "2027-02",
+      "horizonte_meses": 3,
+      "emitido_antes_de_inicio_mes": true,
+      "pronostico_ar1_c": 4.328,
+      "persistencia_c": 5.349,
+      "estado": "mes_aun_no_maduro",
+      "fecha_minima_verificacion": "2027-03-10"
     }
   ],
   "es_icen_oficial": false,

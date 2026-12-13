@@ -1,0 +1,66 @@
+{
+  "fase": "8A",
+  "tipo": "emision_inmutable_experimental_anomalia_oceanica_mensual",
+  "emision_utc": "2026-12-13T06:03:58+00:00",
+  "emision_local_peru": "2026-12-13T01:03:58-05:00",
+  "mes_origen": "2026-11",
+  "anomalia_observada_origen_c": 5.34867,
+  "producto": "NOAA NCEI ERSSTv5 Niño 1+2, anomalía 1991-2020 reconstruida por OAF",
+  "climatologia_noaa_archivo": "1971-2000",
+  "climatologia_oaf_ajustada": "1991-2020",
+  "fuente_noaa": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.el_nino.dat",
+  "sha256_modelo_ncei_6d": "f82baf33e436c717928f96a4bc2cbf25ad937610e904ed10ba75cf2150d410b7",
+  "sha256_serie_reajustada": "c20ae5ce1e56a1c13e570b68e96f1143c02c4287cc81302b163497e89f79caac",
+  "fecha_elaboracion_modelo_utc": "2026-12-13T05:37:13+00:00",
+  "calidad_contraste_fuentes": true,
+  "pronosticos": [
+    {
+      "horizonte_meses": 1,
+      "mes_objetivo": "2026-12",
+      "pronostico_ar1_c": 4.985,
+      "persistencia_c": 5.349,
+      "emitido_antes_de_inicio_mes": false,
+      "clase_emision": "estimacion_intramensual_nowcast",
+      "mae_historico_ar1_c": 0.3384,
+      "mae_historico_persistencia_c": 0.3389,
+      "mae_ultimos12_ar1_c": 0.6663,
+      "mae_ultimos12_persistencia_c": 0.5054,
+      "validacion_prospectiva": false
+    },
+    {
+      "horizonte_meses": 2,
+      "mes_objetivo": "2027-01",
+      "pronostico_ar1_c": 4.645,
+      "persistencia_c": 5.349,
+      "emitido_antes_de_inicio_mes": true,
+      "clase_emision": "pronostico_previo_al_mes",
+      "mae_historico_ar1_c": 0.4987,
+      "mae_historico_persistencia_c": 0.5161,
+      "mae_ultimos12_ar1_c": 1.2099,
+      "mae_ultimos12_persistencia_c": 0.9621,
+      "validacion_prospectiva": false
+    },
+    {
+      "horizonte_meses": 3,
+      "mes_objetivo": "2027-02",
+      "pronostico_ar1_c": 4.328,
+      "persistencia_c": 5.349,
+      "emitido_antes_de_inicio_mes": true,
+      "clase_emision": "pronostico_previo_al_mes",
+      "mae_historico_ar1_c": 0.6319,
+      "mae_historico_persistencia_c": 0.6763,
+      "mae_ultimos12_ar1_c": 1.6207,
+      "mae_ultimos12_persistencia_c": 1.3404,
+      "validacion_prospectiva": false
+    }
+  ],
+  "es_icen_oficial": false,
+  "es_alerta_enfen": false,
+  "prediccion_elnino_costero_validada": false,
+  "modelo_supera_persistencia_demostrado": false,
+  "observaciones": [
+    "Si el pronóstico se emite después del inicio del mes objetivo, se declara estimación intramensual, NO predicción enteramente previa al mes.",
+    "Esta emisión fija cálculos y fuentes como evidencia fechada; verificaciones futuras contra series NOAA pueden usar datos revisados.",
+    "Modelo AR(1) experimental; MAE reciente peor que persistencia al preparar fase 8A. No usar como alerta ENSO, ICEN oficial ni recomendación agrícola."
+  ]
+}
