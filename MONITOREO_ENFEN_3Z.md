@@ -2,12 +2,12 @@
 
 **Esta fuente informa del ESTADO INSTITUCIONAL de El Niño Costero. No es un pronóstico propio, ni una alerta del observatorio.**
 
-- Fecha de consulta UTC: 2026-12-08T04:38:33+00:00
-- Número: 21
+- Fecha de consulta UTC: 2026-12-15T12:13:08+00:00
+- Número: 22
 - Fecha de emisión: None
 - Estado institucional confirmado textualmente: no_verificado
 - Control de calidad: estado_no_verificado
-- Documento oficial: https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b177dc5593d71796701637
+- Documento oficial: https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/?wpdmdl=2250&refresh=6b212ed4cf9e01797336788
 - Última edad comprobada (días): None
 - Archivo de comunicados: https://enfen.imarpe.gob.pe/comunicados/
 
