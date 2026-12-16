@@ -1,6 +1,6 @@
 {
   "fase": "7B_prospectivo",
-  "fecha_generacion_utc": "2026-12-16T07:22:59+00:00",
+  "fecha_generacion_utc": "2026-12-16T22:38:02+00:00",
   "estado": "verificacion_meteorologica",
   "es_prediccion_enfermedad": false,
   "hay_validacion_biologica": false,
@@ -9,7 +9,7 @@
   "demora_minima_dias": 7,
   "primer_dia_predicho": "2026-10-16",
   "primer_dia_elegible": "2026-10-23",
-  "jornadas_archivadas": 1400,
+  "jornadas_archivadas": 1428,
   "jornadas_elegibles": 1252,
   "jornadas_verificadas": 1252,
   "jornadas_referencia_incompleta": 0,
