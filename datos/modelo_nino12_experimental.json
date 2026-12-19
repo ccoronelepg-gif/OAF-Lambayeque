@@ -7,64 +7,59 @@
   "es_icen": false,
   "es_pronostico_institucional": false,
   "estado_modelo": "EXPERIMENTAL_NO_VALIDADO_OPERATIVAMENTE",
-  "fecha_procesamiento_utc": "2026-11-19T14:27:31+00:00",
+  "fecha_procesamiento_utc": "2026-12-19T17:40:59+00:00",
   "archivo_fuente": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices",
   "mes_primero": "1982-01",
-  "mes_ultimo_observado": "2026-10",
-  "mes_predicho": "2026-11",
-  "ultimo_valor_anomalia_c": 5.25,
-  "pronostico_persistencia_c": 5.25,
-  "pronostico_ar1_c": 4.9,
+  "mes_ultimo_observado": "2026-11",
+  "mes_predicho": "2026-12",
+  "ultimo_valor_anomalia_c": 5.68,
+  "pronostico_persistencia_c": 5.68,
+  "pronostico_ar1_c": 5.34,
   "intervalo_empirico_ar1_p10_p90_c": [
-    4.34,
-    5.62
+    4.78,
+    6.05
   ],
-  "ar1_intercepto": 0.01187,
-  "ar1_pendiente": 0.93178,
+  "ar1_intercepto": 0.01311,
+  "ar1_pendiente": 0.93766,
   "evaluacion": {
     "procedimiento": "expanding window month-ahead retrospectivo",
     "primer_origen": "2010-01",
-    "ultimo_origen": "2026-09",
-    "num_folds": 201,
+    "ultimo_origen": "2026-10",
+    "num_folds": 202,
     "metricas": {
       "ar1": {
-        "mae_c": 0.3775,
-        "rmse_c": 0.4775,
-        "n": 201
+        "mae_c": 0.3795,
+        "rmse_c": 0.4794,
+        "n": 202
       },
       "persistencia": {
-        "mae_c": 0.3806,
-        "rmse_c": 0.4754,
-        "n": 201
+        "mae_c": 0.3809,
+        "rmse_c": 0.4752,
+        "n": 202
       },
       "climatologia_cero": {
-        "mae_c": 0.8638,
-        "rmse_c": 1.1974,
-        "n": 201
+        "mae_c": 0.8877,
+        "rmse_c": 1.2596,
+        "n": 202
       }
     },
-    "habilidad_mae_respecto_persistencia": 0.0081,
+    "habilidad_mae_respecto_persistencia": 0.0037,
     "supera_persistencia_mae": true,
     "reciente_12_meses": {
-      "mae_ar1_c": 0.6464,
-      "mae_persistencia_c": 0.5058,
-      "habilidad_relativa": -0.2778,
+      "mae_ar1_c": 0.6858,
+      "mae_persistencia_c": 0.5167,
+      "habilidad_relativa": -0.3274,
       "supera_persistencia": false
     },
     "intervalo_heuristico_skill_95": [
-      -0.0105,
-      0.0537
+      -0.0183,
+      0.0517
     ],
     "intervalo_metodo": "2000 remuestreos de bloques móviles de 12 meses, sobre errores pareados ya evaluados",
     "habilidad_consistente_demostrada": false,
     "advertencia": "La evaluación con una serie NOAA reprocesada y normal 1991-2020 no equivale a archivos de emisión real-time; el intervalo P10-P90 de residuos retrospectivos no garantiza cobertura futura."
   },
   "series_recientes": [
-    {
-      "mes": "2024-11",
-      "nino12_tsm_c": 21.88,
-      "nino12_anom_c": 0.26
-    },
     {
       "mes": "2024-12",
       "nino12_tsm_c": 22.74,
@@ -179,6 +174,11 @@
       "mes": "2026-10",
       "nino12_tsm_c": 26.12,
       "nino12_anom_c": 5.25
+    },
+    {
+      "mes": "2026-11",
+      "nino12_tsm_c": 27.3,
+      "nino12_anom_c": 5.68
     }
   ],
   "limitaciones": [
