@@ -1,6 +1,6 @@
 {
   "fase": "6D",
-  "fecha_procesamiento_utc": "2026-12-13T05:37:13+00:00",
+  "fecha_procesamiento_utc": "2026-12-19T18:20:39+00:00",
   "fuente": "NOAA NCEI",
   "url_fuente": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.el_nino.dat",
   "producto": "ERSSTv5 Niño 1+2 NOAA NCEI: rebajado 1971-2000 -> 1991-2020 por OAF",
@@ -160,10 +160,10 @@
   },
   "comparacion_oisst": {
     "estado": "comparacion_exploratoria_no_validacion",
-    "meses_comunes": 538,
-    "mae_entre_productos_c": 0.2069,
-    "ultimo_mes_comun": "2026-10",
-    "diferencia_ultimo_mes_c": -0.306,
+    "meses_comunes": 539,
+    "mae_entre_productos_c": 0.2072,
+    "ultimo_mes_comun": "2026-11",
+    "diferencia_ultimo_mes_c": -0.331,
     "nota": "Diferencias entre productos no son error de predicción ni validación instrumental"
   },
   "advertencias": [
