@@ -1,7 +1,7 @@
 {
   "fase": "8A",
   "estado": "con_verificaciones_exploratorias",
-  "ultima_actualizacion_utc": "2026-12-13T06:03:58+00:00",
+  "ultima_actualizacion_utc": "2026-12-19T19:15:17+00:00",
   "ultima_emision_almacenada": "datos/pronosticos_oceanicos_emitidos/2026-11.json",
   "ultimo_mes_observado": "2026-11",
   "numero_emisiones": 3,
