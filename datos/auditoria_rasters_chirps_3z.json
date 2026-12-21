@@ -121,21 +121,21 @@
   },
   {
     "mes": "2026-10",
-    "estado": "descargado_y_extraido",
+    "estado": "no_disponible",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif",
-    "bytes": 4207262,
-    "sha256": "75afb329c5c673a607298d7400b38f8edac0b98febbab9929d56c7cc029f190f",
-    "last_modified_http": "Fri, 13 Nov 2026 20:19:49 GMT",
-    "etag_http": "\"6af770e5-40329e\"",
-    "estaciones_extraidas": 5,
-    "unidad": "mm/mes",
-    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
+    "estaciones_extraidas": 0,
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif"
   },
   {
     "mes": "2026-11",
-    "estado": "no_disponible",
+    "estado": "descargado_y_extraido",
     "fuente": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif",
-    "estaciones_extraidas": 0,
-    "error": "FileNotFoundError: Archivo no publicado HTTP 404"
+    "bytes": 4236212,
+    "sha256": "6a232106c0e2bfe03d3995bd54d3bc7af6c89c6a85a6194e95774cbb39ef04fb",
+    "last_modified_http": "Wed, 16 Dec 2026 17:59:49 GMT",
+    "etag_http": "\"6b22d195-40a3b4\"",
+    "estaciones_extraidas": 5,
+    "unidad": "mm/mes",
+    "tipo_dato": "ESTIMADO_SATELITAL_GAUGE_BLEND"
   }
 ]

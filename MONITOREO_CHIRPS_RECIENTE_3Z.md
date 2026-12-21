@@ -5,11 +5,11 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 
 ## Periodo y disponibilidad verificada
 
-- Fecha de consulta UTC: 2026-12-15T11:59:15+00:00
+- Fecha de consulta UTC: 2026-12-21T22:36:55+00:00
 - Ventana de 12 meses calendarios CERRADOS: 2025-12 a 2026-11.
 - Meses con raster descargado y cinco valores revisados: **11**.
 - Meses con raster no disponible/fallido: **1**.
-- Último mes CHIRPS realmente accesible: **2026-10**.
+- Último mes CHIRPS realmente accesible: **2026-11**.
 - Estado de actualización: disponible_para_ventana_consultada.
 - La clasificación final/preliminar exacta del archivo no se afirma hasta consultar su metadato oficial; puede revisarse posteriormente.
 
@@ -27,11 +27,11 @@ Cada valor corresponde a **precipitación mensual estimada de una celda de 0,05�
 | 2026-07 | 0.000 | 1.299 | 0.225 | 0.458 | 0.000 |
 | 2026-08 | 2.394 | 1.275 | 1.525 | 2.281 | 9.419 |
 | 2026-09 | 0.000 | 0.000 | 0.000 | 0.000 | 13.067 |
-| 2026-10 | 0.000 | 0.000 | 0.000 | 0.000 | 9.584 |
+| 2026-11 | 19.466 | 8.669 | 1.411 | 0.000 | 50.882 |
 
 ## Meses no disponibles
 
-- **2026-11**: FileNotFoundError: Archivo no publicado HTTP 404 (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif)
+- **2026-10**: HTTPError: 429 Client Error: Too Many Requests for url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif (https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif)
 
 ## Condiciones científicas
 
