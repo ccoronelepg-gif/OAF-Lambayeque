@@ -1,7 +1,7 @@
 {
   "fase": "6G",
-  "generado_utc": "2026-12-23T20:15:29+00:00",
-  "hoy_local_peru": "2026-12-23",
+  "generado_utc": "2026-12-24T20:18:25+00:00",
+  "hoy_local_peru": "2026-12-24",
   "estado": "con_resultados_reanalisis",
   "tipo": "verificacion_de_pronosticos_externos_emitidos_antes_del_evento",
   "son_predicciones_oaf": false,
@@ -9,11 +9,11 @@
   "retraso_seguridad_dias": 7,
   "primera_fecha_valida_archivada": "2026-10-15",
   "primera_fecha_elegible": "2026-10-22",
-  "jornadas_pronosticadas_en_archivo": 1764,
-  "jornadas_elegibles": 1480,
-  "jornadas_verificadas": 1480,
+  "jornadas_pronosticadas_en_archivo": 1792,
+  "jornadas_elegibles": 1500,
+  "jornadas_verificadas": 1500,
   "jornadas_con_referencia_incompleta": 0,
-  "emisiones_distintas_verificadas": 55,
+  "emisiones_distintas_verificadas": 56,
   "variables_evaluadas": [
     {
       "nombre": "temperature_2m_mean",
@@ -37,10 +37,10 @@
       "horizonte_dias": 1,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 55,
-      "mae": 1.7218,
-      "sesgo": -0.2564,
-      "rmse": 3.499,
+      "n_emisiones_verificadas": 56,
+      "mae": 1.7643,
+      "sesgo": -0.325,
+      "rmse": 3.5106,
       "validacion_operativa": false
     },
     {
@@ -48,10 +48,10 @@
       "horizonte_dias": 1,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 55,
-      "mae": 3.2384,
-      "sesgo": 2.938,
-      "rmse": 3.9341,
+      "n_emisiones_verificadas": 56,
+      "mae": 3.2952,
+      "sesgo": 3.0002,
+      "rmse": 3.9921,
       "validacion_operativa": false
     },
     {
@@ -59,10 +59,10 @@
       "horizonte_dias": 1,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 55,
-      "mae": 0.36,
-      "sesgo": 0.2364,
-      "rmse": 0.4549,
+      "n_emisiones_verificadas": 56,
+      "mae": 0.3679,
+      "sesgo": 0.2464,
+      "rmse": 0.4633,
       "validacion_operativa": false
     },
     {
@@ -70,10 +70,10 @@
       "horizonte_dias": 2,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 54,
-      "mae": 3.1278,
-      "sesgo": -0.7278,
-      "rmse": 6.4328,
+      "n_emisiones_verificadas": 55,
+      "mae": 3.1418,
+      "sesgo": -0.7855,
+      "rmse": 6.3957,
       "validacion_operativa": false
     },
     {
@@ -81,10 +81,10 @@
       "horizonte_dias": 2,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 54,
-      "mae": 4.3089,
-      "sesgo": 3.9463,
-      "rmse": 5.0177,
+      "n_emisiones_verificadas": 55,
+      "mae": 4.3165,
+      "sesgo": 3.9605,
+      "rmse": 5.0126,
       "validacion_operativa": false
     },
     {
@@ -92,10 +92,10 @@
       "horizonte_dias": 2,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 54,
-      "mae": 0.3648,
-      "sesgo": 0.1981,
-      "rmse": 0.4681,
+      "n_emisiones_verificadas": 55,
+      "mae": 0.3709,
+      "sesgo": 0.2073,
+      "rmse": 0.4733,
       "validacion_operativa": false
     },
     {
@@ -136,10 +136,10 @@
       "horizonte_dias": 4,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 53,
-      "mae": 2.3,
-      "sesgo": -1.8849,
-      "rmse": 4.8984,
+      "n_emisiones_verificadas": 54,
+      "mae": 2.3259,
+      "sesgo": -1.9185,
+      "rmse": 4.8789,
       "validacion_operativa": false
     },
     {
@@ -147,10 +147,10 @@
       "horizonte_dias": 4,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 53,
-      "mae": 3.6653,
-      "sesgo": 3.3158,
-      "rmse": 4.5405,
+      "n_emisiones_verificadas": 54,
+      "mae": 3.7231,
+      "sesgo": 3.3802,
+      "rmse": 4.5922,
       "validacion_operativa": false
     },
     {
@@ -158,21 +158,21 @@
       "horizonte_dias": 4,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
+      "n_emisiones_verificadas": 54,
+      "mae": 0.4259,
+      "sesgo": 0.2296,
+      "rmse": 0.5292,
+      "validacion_operativa": false
+    },
+    {
+      "localidad": "Chiclayo",
+      "horizonte_dias": 5,
+      "variable": "precipitation_sum",
+      "unidad": "mm",
       "n_emisiones_verificadas": 53,
-      "mae": 0.4245,
-      "sesgo": 0.2245,
-      "rmse": 0.5297,
-      "validacion_operativa": false
-    },
-    {
-      "localidad": "Chiclayo",
-      "horizonte_dias": 5,
-      "variable": "precipitation_sum",
-      "unidad": "mm",
-      "n_emisiones_verificadas": 52,
-      "mae": 2.9673,
-      "sesgo": -2.1635,
-      "rmse": 6.9514,
+      "mae": 2.9906,
+      "sesgo": -2.2019,
+      "rmse": 6.9097,
       "validacion_operativa": false
     },
     {
@@ -180,10 +180,10 @@
       "horizonte_dias": 5,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 52,
-      "mae": 4.3767,
-      "sesgo": 3.646,
-      "rmse": 5.3515,
+      "n_emisiones_verificadas": 53,
+      "mae": 4.4077,
+      "sesgo": 3.6908,
+      "rmse": 5.3649,
       "validacion_operativa": false
     },
     {
@@ -191,10 +191,10 @@
       "horizonte_dias": 5,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 52,
-      "mae": 0.5231,
-      "sesgo": 0.3077,
-      "rmse": 0.6578,
+      "n_emisiones_verificadas": 53,
+      "mae": 0.5245,
+      "sesgo": 0.3132,
+      "rmse": 0.6568,
       "validacion_operativa": false
     },
     {
@@ -202,10 +202,10 @@
       "horizonte_dias": 6,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 51,
-      "mae": 3.2431,
-      "sesgo": -1.9255,
-      "rmse": 7.6493,
+      "n_emisiones_verificadas": 52,
+      "mae": 3.2192,
+      "sesgo": -1.9269,
+      "rmse": 7.5804,
       "validacion_operativa": false
     },
     {
@@ -213,10 +213,10 @@
       "horizonte_dias": 6,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 51,
-      "mae": 4.67,
-      "sesgo": 3.9037,
-      "rmse": 5.7115,
+      "n_emisiones_verificadas": 52,
+      "mae": 4.6956,
+      "sesgo": 3.944,
+      "rmse": 5.7172,
       "validacion_operativa": false
     },
     {
@@ -224,10 +224,10 @@
       "horizonte_dias": 6,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 51,
-      "mae": 0.5549,
-      "sesgo": 0.2451,
-      "rmse": 0.7161,
+      "n_emisiones_verificadas": 52,
+      "mae": 0.55,
+      "sesgo": 0.2462,
+      "rmse": 0.7104,
       "validacion_operativa": false
     },
     {
@@ -268,10 +268,10 @@
       "horizonte_dias": 1,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 55,
-      "mae": 10.8055,
-      "sesgo": -6.0673,
-      "rmse": 16.6925,
+      "n_emisiones_verificadas": 56,
+      "mae": 10.9554,
+      "sesgo": -6.3018,
+      "rmse": 16.7406,
       "validacion_operativa": false
     },
     {
@@ -279,10 +279,10 @@
       "horizonte_dias": 1,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 55,
-      "mae": 2.5578,
-      "sesgo": -0.5709,
-      "rmse": 3.0711,
+      "n_emisiones_verificadas": 56,
+      "mae": 2.56,
+      "sesgo": -0.5129,
+      "rmse": 3.0646,
       "validacion_operativa": false
     },
     {
@@ -290,10 +290,10 @@
       "horizonte_dias": 1,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 55,
-      "mae": 1.1564,
-      "sesgo": 1.1564,
-      "rmse": 1.2574,
+      "n_emisiones_verificadas": 56,
+      "mae": 1.1589,
+      "sesgo": 1.1589,
+      "rmse": 1.2582,
       "validacion_operativa": false
     },
     {
@@ -301,10 +301,10 @@
       "horizonte_dias": 2,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 54,
-      "mae": 12.4667,
-      "sesgo": -9.8444,
-      "rmse": 20.0655,
+      "n_emisiones_verificadas": 55,
+      "mae": 12.5109,
+      "sesgo": -9.9364,
+      "rmse": 19.9835,
       "validacion_operativa": false
     },
     {
@@ -312,10 +312,10 @@
       "horizonte_dias": 2,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 54,
-      "mae": 3.0428,
-      "sesgo": 0.718,
-      "rmse": 3.8973,
+      "n_emisiones_verificadas": 55,
+      "mae": 3.0236,
+      "sesgo": 0.7411,
+      "rmse": 3.8711,
       "validacion_operativa": false
     },
     {
@@ -323,10 +323,10 @@
       "horizonte_dias": 2,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 54,
+      "n_emisiones_verificadas": 55,
       "mae": 1.3,
       "sesgo": 1.3,
-      "rmse": 1.4008,
+      "rmse": 1.399,
       "validacion_operativa": false
     },
     {
@@ -367,10 +367,10 @@
       "horizonte_dias": 4,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 53,
-      "mae": 11.366,
-      "sesgo": -10.4717,
-      "rmse": 19.2894,
+      "n_emisiones_verificadas": 54,
+      "mae": 11.5407,
+      "sesgo": -10.663,
+      "rmse": 19.3184,
       "validacion_operativa": false
     },
     {
@@ -378,10 +378,10 @@
       "horizonte_dias": 4,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 53,
-      "mae": 3.3096,
-      "sesgo": 0.427,
-      "rmse": 4.1218,
+      "n_emisiones_verificadas": 54,
+      "mae": 3.2919,
+      "sesgo": 0.4626,
+      "rmse": 4.0959,
       "validacion_operativa": false
     },
     {
@@ -389,10 +389,10 @@
       "horizonte_dias": 4,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 53,
+      "n_emisiones_verificadas": 54,
       "mae": 1.3019,
       "sesgo": 1.3019,
-      "rmse": 1.4201,
+      "rmse": 1.4179,
       "validacion_operativa": false
     },
     {
@@ -400,10 +400,10 @@
       "horizonte_dias": 5,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 52,
-      "mae": 12.7019,
-      "sesgo": -11.3904,
-      "rmse": 20.9489,
+      "n_emisiones_verificadas": 53,
+      "mae": 12.8396,
+      "sesgo": -11.5528,
+      "rmse": 20.9314,
       "validacion_operativa": false
     },
     {
@@ -411,10 +411,10 @@
       "horizonte_dias": 5,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 52,
-      "mae": 3.8777,
-      "sesgo": 0.7181,
-      "rmse": 5.0108,
+      "n_emisiones_verificadas": 53,
+      "mae": 3.8713,
+      "sesgo": 0.7713,
+      "rmse": 4.9871,
       "validacion_operativa": false
     },
     {
@@ -422,10 +422,10 @@
       "horizonte_dias": 5,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 52,
-      "mae": 1.3712,
-      "sesgo": 1.3712,
-      "rmse": 1.4912,
+      "n_emisiones_verificadas": 53,
+      "mae": 1.3717,
+      "sesgo": 1.3717,
+      "rmse": 1.4895,
       "validacion_operativa": false
     },
     {
@@ -433,10 +433,10 @@
       "horizonte_dias": 6,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 51,
-      "mae": 13.4314,
-      "sesgo": -12.5922,
-      "rmse": 21.7683,
+      "n_emisiones_verificadas": 52,
+      "mae": 13.5346,
+      "sesgo": -11.9885,
+      "rmse": 21.715,
       "validacion_operativa": false
     },
     {
@@ -444,10 +444,10 @@
       "horizonte_dias": 6,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 51,
-      "mae": 3.8171,
-      "sesgo": 0.9331,
-      "rmse": 4.6358,
+      "n_emisiones_verificadas": 52,
+      "mae": 3.7835,
+      "sesgo": 0.955,
+      "rmse": 4.6,
       "validacion_operativa": false
     },
     {
@@ -455,10 +455,10 @@
       "horizonte_dias": 6,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 51,
-      "mae": 1.3745,
-      "sesgo": 1.3745,
-      "rmse": 1.5364,
+      "n_emisiones_verificadas": 52,
+      "mae": 1.3654,
+      "sesgo": 1.3654,
+      "rmse": 1.5267,
       "validacion_operativa": false
     },
     {
@@ -499,10 +499,10 @@
       "horizonte_dias": 1,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 55,
-      "mae": 15.66,
-      "sesgo": -1.6418,
-      "rmse": 24.1876,
+      "n_emisiones_verificadas": 56,
+      "mae": 15.6107,
+      "sesgo": -1.8429,
+      "rmse": 24.0326,
       "validacion_operativa": false
     },
     {
@@ -510,10 +510,10 @@
       "horizonte_dias": 1,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 55,
-      "mae": 2.0738,
-      "sesgo": -1.1662,
-      "rmse": 2.5656,
+      "n_emisiones_verificadas": 56,
+      "mae": 2.042,
+      "sesgo": -1.1402,
+      "rmse": 2.5429,
       "validacion_operativa": false
     },
     {
@@ -521,10 +521,10 @@
       "horizonte_dias": 1,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 55,
+      "n_emisiones_verificadas": 56,
       "mae": 0.4036,
-      "sesgo": 0.2364,
-      "rmse": 0.5027,
+      "sesgo": 0.2393,
+      "rmse": 0.5011,
       "validacion_operativa": false
     },
     {
@@ -532,10 +532,10 @@
       "horizonte_dias": 2,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 54,
-      "mae": 15.4907,
-      "sesgo": -9.4574,
-      "rmse": 23.6383,
+      "n_emisiones_verificadas": 55,
+      "mae": 15.3255,
+      "sesgo": -9.1691,
+      "rmse": 23.4383,
       "validacion_operativa": false
     },
     {
@@ -543,10 +543,10 @@
       "horizonte_dias": 2,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 54,
-      "mae": 2.3835,
-      "sesgo": -0.3076,
-      "rmse": 2.8752,
+      "n_emisiones_verificadas": 55,
+      "mae": 2.3584,
+      "sesgo": -0.3202,
+      "rmse": 2.8521,
       "validacion_operativa": false
     },
     {
@@ -554,10 +554,10 @@
       "horizonte_dias": 2,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 54,
-      "mae": 0.5074,
-      "sesgo": 0.363,
-      "rmse": 0.6435,
+      "n_emisiones_verificadas": 55,
+      "mae": 0.5055,
+      "sesgo": 0.3636,
+      "rmse": 0.6399,
       "validacion_operativa": false
     },
     {
@@ -598,10 +598,10 @@
       "horizonte_dias": 4,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 53,
-      "mae": 13.0189,
-      "sesgo": -8.0302,
-      "rmse": 21.0903,
+      "n_emisiones_verificadas": 54,
+      "mae": 12.9111,
+      "sesgo": -8.0148,
+      "rmse": 20.9171,
       "validacion_operativa": false
     },
     {
@@ -609,10 +609,10 @@
       "horizonte_dias": 4,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 53,
-      "mae": 2.8075,
-      "sesgo": -0.1211,
-      "rmse": 3.5967,
+      "n_emisiones_verificadas": 54,
+      "mae": 2.7706,
+      "sesgo": -0.1039,
+      "rmse": 3.5649,
       "validacion_operativa": false
     },
     {
@@ -620,21 +620,21 @@
       "horizonte_dias": 4,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
+      "n_emisiones_verificadas": 54,
+      "mae": 0.563,
+      "sesgo": 0.3926,
+      "rmse": 0.6866,
+      "validacion_operativa": false
+    },
+    {
+      "localidad": "Motupe",
+      "horizonte_dias": 5,
+      "variable": "precipitation_sum",
+      "unidad": "mm",
       "n_emisiones_verificadas": 53,
-      "mae": 0.5679,
-      "sesgo": 0.3943,
-      "rmse": 0.6919,
-      "validacion_operativa": false
-    },
-    {
-      "localidad": "Motupe",
-      "horizonte_dias": 5,
-      "variable": "precipitation_sum",
-      "unidad": "mm",
-      "n_emisiones_verificadas": 52,
-      "mae": 14.5769,
-      "sesgo": -11.0115,
-      "rmse": 22.6478,
+      "mae": 14.6396,
+      "sesgo": -11.1415,
+      "rmse": 22.5675,
       "validacion_operativa": false
     },
     {
@@ -642,10 +642,10 @@
       "horizonte_dias": 5,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 52,
-      "mae": 3.2785,
-      "sesgo": 0.0112,
-      "rmse": 4.3154,
+      "n_emisiones_verificadas": 53,
+      "mae": 3.2209,
+      "sesgo": 0.0066,
+      "rmse": 4.2746,
       "validacion_operativa": false
     },
     {
@@ -653,10 +653,10 @@
       "horizonte_dias": 5,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 52,
-      "mae": 0.5769,
-      "sesgo": 0.4423,
-      "rmse": 0.7823,
+      "n_emisiones_verificadas": 53,
+      "mae": 0.5774,
+      "sesgo": 0.4453,
+      "rmse": 0.7792,
       "validacion_operativa": false
     },
     {
@@ -664,10 +664,10 @@
       "horizonte_dias": 6,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 51,
-      "mae": 18.1922,
-      "sesgo": -15.5569,
-      "rmse": 28.1118,
+      "n_emisiones_verificadas": 52,
+      "mae": 18.6577,
+      "sesgo": -14.4423,
+      "rmse": 28.4544,
       "validacion_operativa": false
     },
     {
@@ -675,10 +675,10 @@
       "horizonte_dias": 6,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 51,
-      "mae": 3.2139,
-      "sesgo": 0.5833,
-      "rmse": 3.9368,
+      "n_emisiones_verificadas": 52,
+      "mae": 3.1856,
+      "sesgo": 0.5387,
+      "rmse": 3.9063,
       "validacion_operativa": false
     },
     {
@@ -686,10 +686,10 @@
       "horizonte_dias": 6,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 51,
-      "mae": 0.6647,
-      "sesgo": 0.3392,
-      "rmse": 0.8082,
+      "n_emisiones_verificadas": 52,
+      "mae": 0.6615,
+      "sesgo": 0.3423,
+      "rmse": 0.8034,
       "validacion_operativa": false
     },
     {
@@ -730,10 +730,10 @@
       "horizonte_dias": 1,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 55,
-      "mae": 15.12,
-      "sesgo": 4.3164,
-      "rmse": 23.8644,
+      "n_emisiones_verificadas": 56,
+      "mae": 14.975,
+      "sesgo": 4.1143,
+      "rmse": 23.6689,
       "validacion_operativa": false
     },
     {
@@ -741,10 +741,10 @@
       "horizonte_dias": 1,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 55,
-      "mae": 2.3195,
-      "sesgo": -1.51,
-      "rmse": 2.8469,
+      "n_emisiones_verificadas": 56,
+      "mae": 2.302,
+      "sesgo": -1.507,
+      "rmse": 2.827,
       "validacion_operativa": false
     },
     {
@@ -752,10 +752,10 @@
       "horizonte_dias": 1,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 55,
-      "mae": 0.4727,
-      "sesgo": 0.2,
-      "rmse": 0.5847,
+      "n_emisiones_verificadas": 56,
+      "mae": 0.4732,
+      "sesgo": 0.2054,
+      "rmse": 0.5832,
       "validacion_operativa": false
     },
     {
@@ -763,10 +763,10 @@
       "horizonte_dias": 2,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 54,
-      "mae": 11.4722,
-      "sesgo": -1.913,
-      "rmse": 17.4644,
+      "n_emisiones_verificadas": 55,
+      "mae": 12.1855,
+      "sesgo": -0.9564,
+      "rmse": 18.6064,
       "validacion_operativa": false
     },
     {
@@ -774,10 +774,10 @@
       "horizonte_dias": 2,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 54,
-      "mae": 2.5354,
-      "sesgo": -1.068,
-      "rmse": 3.1362,
+      "n_emisiones_verificadas": 55,
+      "mae": 2.5624,
+      "sesgo": -1.1216,
+      "rmse": 3.1545,
       "validacion_operativa": false
     },
     {
@@ -785,10 +785,10 @@
       "horizonte_dias": 2,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 54,
-      "mae": 0.5944,
-      "sesgo": 0.2833,
-      "rmse": 0.7271,
+      "n_emisiones_verificadas": 55,
+      "mae": 0.5927,
+      "sesgo": 0.2873,
+      "rmse": 0.7236,
       "validacion_operativa": false
     },
     {
@@ -829,10 +829,10 @@
       "horizonte_dias": 4,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 53,
-      "mae": 9.4019,
-      "sesgo": -4.1453,
-      "rmse": 16.0896,
+      "n_emisiones_verificadas": 54,
+      "mae": 9.4444,
+      "sesgo": -3.8519,
+      "rmse": 16.0193,
       "validacion_operativa": false
     },
     {
@@ -840,10 +840,10 @@
       "horizonte_dias": 4,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 53,
-      "mae": 3.5504,
-      "sesgo": -0.5477,
-      "rmse": 4.2795,
+      "n_emisiones_verificadas": 54,
+      "mae": 3.5337,
+      "sesgo": -0.5867,
+      "rmse": 4.255,
       "validacion_operativa": false
     },
     {
@@ -851,21 +851,21 @@
       "horizonte_dias": 4,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
+      "n_emisiones_verificadas": 54,
+      "mae": 0.7241,
+      "sesgo": 0.4056,
+      "rmse": 0.9005,
+      "validacion_operativa": false
+    },
+    {
+      "localidad": "Olmos",
+      "horizonte_dias": 5,
+      "variable": "precipitation_sum",
+      "unidad": "mm",
       "n_emisiones_verificadas": 53,
-      "mae": 0.7302,
-      "sesgo": 0.4057,
-      "rmse": 0.9073,
-      "validacion_operativa": false
-    },
-    {
-      "localidad": "Olmos",
-      "horizonte_dias": 5,
-      "variable": "precipitation_sum",
-      "unidad": "mm",
-      "n_emisiones_verificadas": 52,
-      "mae": 9.6846,
-      "sesgo": -4.6269,
-      "rmse": 15.9735,
+      "mae": 9.5302,
+      "sesgo": -4.5679,
+      "rmse": 15.8234,
       "validacion_operativa": false
     },
     {
@@ -873,10 +873,10 @@
       "horizonte_dias": 5,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 52,
-      "mae": 3.2904,
-      "sesgo": -0.2823,
-      "rmse": 4.4165,
+      "n_emisiones_verificadas": 53,
+      "mae": 3.3175,
+      "sesgo": -0.3662,
+      "rmse": 4.4226,
       "validacion_operativa": false
     },
     {
@@ -884,10 +884,10 @@
       "horizonte_dias": 5,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 52,
-      "mae": 0.7481,
-      "sesgo": 0.4288,
-      "rmse": 0.9455,
+      "n_emisiones_verificadas": 53,
+      "mae": 0.7396,
+      "sesgo": 0.4264,
+      "rmse": 0.9375,
       "validacion_operativa": false
     },
     {
@@ -895,10 +895,10 @@
       "horizonte_dias": 6,
       "variable": "precipitation_sum",
       "unidad": "mm",
-      "n_emisiones_verificadas": 51,
-      "mae": 11.4,
-      "sesgo": -8.0941,
-      "rmse": 18.5769,
+      "n_emisiones_verificadas": 52,
+      "mae": 12.1115,
+      "sesgo": -7.0077,
+      "rmse": 19.5835,
       "validacion_operativa": false
     },
     {
@@ -906,10 +906,10 @@
       "horizonte_dias": 6,
       "variable": "shortwave_radiation_sum",
       "unidad": "MJ/m²",
-      "n_emisiones_verificadas": 51,
-      "mae": 3.4639,
-      "sesgo": -0.1318,
-      "rmse": 3.9662,
+      "n_emisiones_verificadas": 52,
+      "mae": 3.4958,
+      "sesgo": -0.2277,
+      "rmse": 3.9916,
       "validacion_operativa": false
     },
     {
@@ -917,10 +917,10 @@
       "horizonte_dias": 6,
       "variable": "temperature_2m_mean",
       "unidad": "°C",
-      "n_emisiones_verificadas": 51,
-      "mae": 0.8588,
-      "sesgo": 0.2941,
-      "rmse": 1.0148,
+      "n_emisiones_verificadas": 52,
+      "mae": 0.8462,
+      "sesgo": 0.2923,
+      "rmse": 1.0054,
       "validacion_operativa": false
     },
     {
