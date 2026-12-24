@@ -1,11 +1,11 @@
 {
   "fase": "8U",
   "estado": "pronostico_marino_modelado_archivado",
-  "fecha_de_consulta_utc": "2026-12-23T21:59:24+00:00",
-  "archivo_fecha": "2026-12-23",
+  "fecha_de_consulta_utc": "2026-12-24T22:03:03+00:00",
+  "archivo_fecha": "2026-12-24",
   "periodo": "hasta 3 días de pronóstico, no climatología 1996–2025",
   "fuente": "Open-Meteo Marine / corrientes y SST modeladas MeteoFrance",
-  "sha256_respuesta_marina_original": "730211cee628dee249fb932545267dca5e47da09231d00c11e0239ea8b227eb3",
+  "sha256_respuesta_marina_original": "3c088be580fb93b93c5330b8ee11b1b6fdc2c5a7d0ea1f01cec4a7ed65bfcff5",
   "n_puntos_marinos": 3,
   "puntos": [
     {
@@ -17,12 +17,12 @@
       "unidad_entrada_velocidad_corriente": "km/h",
       "n_horas_con_las_3_variables": 72,
       "n_horas_totales": 72,
-      "sst_media_modelada_c": 29.5111,
-      "velocidad_media_modelada_ms": 0.2002,
-      "u_media_modelada_ms": -0.1289,
-      "v_media_modelada_ms": 0.145,
-      "primer_horario": "2026-12-23T00:00",
-      "ultimo_horario": "2026-12-25T23:00"
+      "sst_media_modelada_c": 29.275,
+      "velocidad_media_modelada_ms": 0.1833,
+      "u_media_modelada_ms": -0.1066,
+      "v_media_modelada_ms": 0.1425,
+      "primer_horario": "2026-12-24T00:00",
+      "ultimo_horario": "2026-12-26T23:00"
     },
     {
       "id": "Centro_mar_abierto",
@@ -33,12 +33,12 @@
       "unidad_entrada_velocidad_corriente": "km/h",
       "n_horas_con_las_3_variables": 72,
       "n_horas_totales": 72,
-      "sst_media_modelada_c": 29.3208,
-      "velocidad_media_modelada_ms": 0.2407,
-      "u_media_modelada_ms": -0.1971,
-      "v_media_modelada_ms": 0.1274,
-      "primer_horario": "2026-12-23T00:00",
-      "ultimo_horario": "2026-12-25T23:00"
+      "sst_media_modelada_c": 28.9847,
+      "velocidad_media_modelada_ms": 0.2762,
+      "u_media_modelada_ms": -0.2385,
+      "v_media_modelada_ms": 0.1212,
+      "primer_horario": "2026-12-24T00:00",
+      "ultimo_horario": "2026-12-26T23:00"
     },
     {
       "id": "Sur_mar_abierto",
@@ -49,12 +49,12 @@
       "unidad_entrada_velocidad_corriente": "km/h",
       "n_horas_con_las_3_variables": 72,
       "n_horas_totales": 72,
-      "sst_media_modelada_c": 29.1472,
-      "velocidad_media_modelada_ms": 0.2049,
-      "u_media_modelada_ms": 0.1494,
-      "v_media_modelada_ms": -0.0946,
-      "primer_horario": "2026-12-23T00:00",
-      "ultimo_horario": "2026-12-25T23:00"
+      "sst_media_modelada_c": 28.8264,
+      "velocidad_media_modelada_ms": 0.1771,
+      "u_media_modelada_ms": 0.0968,
+      "v_media_modelada_ms": -0.0603,
+      "primer_horario": "2026-12-24T00:00",
+      "ultimo_horario": "2026-12-26T23:00"
     }
   ],
   "corrientes_historicas_30_anios_integradas": false,
