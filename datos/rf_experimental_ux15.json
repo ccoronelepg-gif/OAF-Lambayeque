@@ -2,8 +2,8 @@
   "tipo": "RandomForestRegressor original reproducible de investigación, NO modelo operativo",
   "unidades_temperatura": "Diario Tmax; mensual temperatura media (no promedio de Tmax)",
   "estrategia_mejora": "Ajuste de hiperparametros diario 2021-2023/validacion 2024/test 2025, separado para lluvia y Tmax; ajuste mensual congelado 2019-2020; sin promocion automatica.",
-  "fecha_generacion_utc": "2026-12-26T19:41:51+00:00",
-  "fecha_local": "2026-12-26",
+  "fecha_generacion_utc": "2026-12-27T19:59:42+00:00",
+  "fecha_local": "2026-12-27",
   "fuente_historica": "ERA5 reanálisis por Open-Meteo; histórico mensual ERA5 8D del OAF",
   "documentacion": "https://open-meteo.com/en/docs/historical-weather-api",
   "interpretacion": "Candidatos autoregresivos propios; sin skill as-issued, sin validación instrumental, sin probabilidades de ocurrencia certificadas. Los meses Nov-Abr parten de una base ERA5 en septiembre 2026; octubre es un paso puente del modelo.",
@@ -13,7 +13,7 @@
   "horizonte_mensual_inicio": "2026-11",
   "estado": "candidato_experimental_generado",
   "control_nuevos_datos": {
-    "limite_adquisicion_era5": "2026-12-19",
+    "limite_adquisicion_era5": "2026-12-20",
     "series_pronosticos_emitidos_son_etiquetas_entrenamiento": false,
     "fuentes_2026_incorporadas": "solo ERA5 diario disponible hasta fecha completa por localidad; no se imputan pluviómetros ni CHIRPS diarios",
     "test_diario_2025_congelado": true,
@@ -228,10 +228,10 @@
     }
   },
   "datos_fuente": {
-    "Chiclayo": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.7714&longitude=-79.8409&start_date=2021-01-01&end_date=2026-12-19&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
-    "Jayanca": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.39278&longitude=-79.8228&start_date=2021-01-01&end_date=2026-12-19&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
-    "Motupe": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.15083&longitude=-79.7142&start_date=2021-01-01&end_date=2026-12-19&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
-    "Olmos": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.98825&longitude=-79.74723&start_date=2021-01-01&end_date=2026-12-19&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5"
+    "Chiclayo": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.7714&longitude=-79.8409&start_date=2021-01-01&end_date=2026-12-20&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
+    "Jayanca": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.39278&longitude=-79.8228&start_date=2021-01-01&end_date=2026-12-20&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
+    "Motupe": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.15083&longitude=-79.7142&start_date=2021-01-01&end_date=2026-12-20&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5",
+    "Olmos": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.98825&longitude=-79.74723&start_date=2021-01-01&end_date=2026-12-20&daily=precipitation_sum%2Ctemperature_2m_max%2Ctemperature_2m_mean&timezone=America%2FLima&models=era5"
   },
   "sha256_matriz_mensual": "d325d83475b65a4843d089566c627070108276d114221e5ad3a498c26654ccda",
   "ultimo_mes_con_datos": {
@@ -241,165 +241,165 @@
     "Olmos": "2026-11"
   },
   "ultimos_dias_era5": {
-    "Chiclayo": "2026-12-19",
-    "Jayanca": "2026-12-19",
-    "Motupe": "2026-12-19",
-    "Olmos": "2026-12-19"
+    "Chiclayo": "2026-12-20",
+    "Jayanca": "2026-12-20",
+    "Motupe": "2026-12-20",
+    "Olmos": "2026-12-20"
   },
-  "entrenamiento_actualizado_con_era5_hasta": "2026-12-19",
+  "entrenamiento_actualizado_con_era5_hasta": "2026-12-20",
   "n_registros_entrenamiento_disponibles": {
-    "Chiclayo": 2179,
-    "Jayanca": 2179,
-    "Motupe": 2179,
-    "Olmos": 2179
+    "Chiclayo": 2180,
+    "Jayanca": 2180,
+    "Motupe": 2180,
+    "Olmos": 2180
   },
   "pronostico_diario_rf_experimental": {
     "Chiclayo": [
       {
-        "fecha": "2026-12-26",
-        "precipitacion_mm": 2.71,
-        "temperatura_max_c": 31.17
-      },
-      {
         "fecha": "2026-12-27",
-        "precipitacion_mm": 2.7,
-        "temperatura_max_c": 31.07
+        "precipitacion_mm": 1.93,
+        "temperatura_max_c": 31.34
       },
       {
         "fecha": "2026-12-28",
-        "precipitacion_mm": 2.45,
-        "temperatura_max_c": 31.06
+        "precipitacion_mm": 2.07,
+        "temperatura_max_c": 31.11
       },
       {
         "fecha": "2026-12-29",
-        "precipitacion_mm": 2.51,
-        "temperatura_max_c": 31.01
+        "precipitacion_mm": 1.77,
+        "temperatura_max_c": 30.83
       },
       {
         "fecha": "2026-12-30",
-        "precipitacion_mm": 2.31,
-        "temperatura_max_c": 31.02
+        "precipitacion_mm": 1.67,
+        "temperatura_max_c": 30.94
       },
       {
         "fecha": "2026-12-31",
-        "precipitacion_mm": 2.15,
-        "temperatura_max_c": 30.75
+        "precipitacion_mm": 2.12,
+        "temperatura_max_c": 30.8
       },
       {
         "fecha": "2027-01-01",
-        "precipitacion_mm": 2.0,
-        "temperatura_max_c": 30.71
+        "precipitacion_mm": 1.95,
+        "temperatura_max_c": 30.82
+      },
+      {
+        "fecha": "2027-01-02",
+        "precipitacion_mm": 2.17,
+        "temperatura_max_c": 30.92
       }
     ],
     "Jayanca": [
       {
-        "fecha": "2026-12-26",
-        "precipitacion_mm": 21.02,
-        "temperatura_max_c": 30.94
-      },
-      {
         "fecha": "2026-12-27",
-        "precipitacion_mm": 18.9,
-        "temperatura_max_c": 30.8
+        "precipitacion_mm": 9.53,
+        "temperatura_max_c": 31.34
       },
       {
         "fecha": "2026-12-28",
-        "precipitacion_mm": 18.11,
-        "temperatura_max_c": 30.85
+        "precipitacion_mm": 9.54,
+        "temperatura_max_c": 30.8
       },
       {
         "fecha": "2026-12-29",
-        "precipitacion_mm": 15.53,
-        "temperatura_max_c": 30.88
+        "precipitacion_mm": 6.8,
+        "temperatura_max_c": 30.97
       },
       {
         "fecha": "2026-12-30",
-        "precipitacion_mm": 9.13,
-        "temperatura_max_c": 30.91
+        "precipitacion_mm": 7.12,
+        "temperatura_max_c": 31.19
       },
       {
         "fecha": "2026-12-31",
-        "precipitacion_mm": 8.25,
-        "temperatura_max_c": 30.86
+        "precipitacion_mm": 8.06,
+        "temperatura_max_c": 30.83
       },
       {
         "fecha": "2027-01-01",
-        "precipitacion_mm": 7.67,
-        "temperatura_max_c": 30.96
+        "precipitacion_mm": 10.07,
+        "temperatura_max_c": 30.75
+      },
+      {
+        "fecha": "2027-01-02",
+        "precipitacion_mm": 10.13,
+        "temperatura_max_c": 30.83
       }
     ],
     "Motupe": [
       {
-        "fecha": "2026-12-26",
-        "precipitacion_mm": 17.64,
-        "temperatura_max_c": 30.67
-      },
-      {
         "fecha": "2026-12-27",
-        "precipitacion_mm": 13.83,
-        "temperatura_max_c": 30.6
+        "precipitacion_mm": 8.25,
+        "temperatura_max_c": 31.04
       },
       {
         "fecha": "2026-12-28",
-        "precipitacion_mm": 8.95,
-        "temperatura_max_c": 30.59
+        "precipitacion_mm": 9.82,
+        "temperatura_max_c": 31.01
       },
       {
         "fecha": "2026-12-29",
-        "precipitacion_mm": 7.02,
-        "temperatura_max_c": 30.83
+        "precipitacion_mm": 8.38,
+        "temperatura_max_c": 30.93
       },
       {
         "fecha": "2026-12-30",
-        "precipitacion_mm": 5.87,
-        "temperatura_max_c": 31.06
+        "precipitacion_mm": 9.43,
+        "temperatura_max_c": 30.94
       },
       {
         "fecha": "2026-12-31",
-        "precipitacion_mm": 8.34,
-        "temperatura_max_c": 30.83
+        "precipitacion_mm": 9.76,
+        "temperatura_max_c": 30.78
       },
       {
         "fecha": "2027-01-01",
-        "precipitacion_mm": 10.39,
-        "temperatura_max_c": 30.82
+        "precipitacion_mm": 9.5,
+        "temperatura_max_c": 30.73
+      },
+      {
+        "fecha": "2027-01-02",
+        "precipitacion_mm": 9.73,
+        "temperatura_max_c": 30.67
       }
     ],
     "Olmos": [
       {
-        "fecha": "2026-12-26",
-        "precipitacion_mm": 20.44,
-        "temperatura_max_c": 30.69
-      },
-      {
         "fecha": "2026-12-27",
-        "precipitacion_mm": 17.87,
-        "temperatura_max_c": 30.61
+        "precipitacion_mm": 6.47,
+        "temperatura_max_c": 31.27
       },
       {
         "fecha": "2026-12-28",
-        "precipitacion_mm": 15.59,
-        "temperatura_max_c": 30.55
+        "precipitacion_mm": 4.87,
+        "temperatura_max_c": 31.04
       },
       {
         "fecha": "2026-12-29",
-        "precipitacion_mm": 9.68,
-        "temperatura_max_c": 30.56
+        "precipitacion_mm": 4.75,
+        "temperatura_max_c": 30.94
       },
       {
         "fecha": "2026-12-30",
-        "precipitacion_mm": 6.56,
-        "temperatura_max_c": 30.75
+        "precipitacion_mm": 4.68,
+        "temperatura_max_c": 30.99
       },
       {
         "fecha": "2026-12-31",
-        "precipitacion_mm": 6.17,
-        "temperatura_max_c": 30.74
+        "precipitacion_mm": 6.26,
+        "temperatura_max_c": 30.8
       },
       {
         "fecha": "2027-01-01",
-        "precipitacion_mm": 7.44,
-        "temperatura_max_c": 30.7
+        "precipitacion_mm": 7.57,
+        "temperatura_max_c": 30.73
+      },
+      {
+        "fecha": "2027-01-02",
+        "precipitacion_mm": 9.35,
+        "temperatura_max_c": 30.65
       }
     ]
   },
