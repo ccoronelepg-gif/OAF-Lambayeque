@@ -1,24 +1,24 @@
 {
   "esquema": "OAF-fuentes-operativas-2026-v1",
-  "fecha_comprobacion_utc": "2026-12-26T18:15:05+00:00",
+  "fecha_comprobacion_utc": "2026-12-27T18:32:32+00:00",
   "metodo": "Solicitudes HTTPS a páginas oficiales; respuesta HTTP no implica actualización editorial ni disponibilidad de avisos para cada distrito.",
   "fuentes": {
     "enfen": {
       "organismo": "ENFEN",
-      "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/?wpdmdl=2253&refresh=6b300429c0d391798308905",
+      "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/?wpdmdl=2253&refresh=6b3159c10500c1798396353",
       "tipo": "Comunicados institucionales",
       "estado_consulta": "indice_oficial_verificado",
-      "ultima_consulta_utc": "2026-12-26T18:15:05+00:00",
+      "ultima_consulta_utc": "2026-12-27T18:32:32+00:00",
       "fecha_ultimo_documento": null,
       "ultimo_documento": {
         "numero": 22,
         "anio": 2026,
         "titulo": "Comunicado Oficial ENFEN N.º 22-2026",
-        "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/?wpdmdl=2253&refresh=6b300429c0d391798308905"
+        "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/?wpdmdl=2253&refresh=6b3159c10500c1798396353"
       },
       "error": null,
       "respuesta_http": 200,
-      "huella_sha256_html": "b56205413f00f072763f7284c3b3e51cb6184e8b5cdd293b898aba66c8015b58",
+      "huella_sha256_html": "ecef014a829f51c23bdcd4908233a0be9e1bc5f3941ef6af4da2d31d54d4e19b",
       "cambio_html_desde_ultima_consulta": true,
       "no_equivale_a_pronostico_local": true,
       "url_alternativa_oficial": "https://enfen.imarpe.gob.pe/archivo-enfen/"
@@ -28,7 +28,7 @@
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc_Sp.shtml",
       "tipo": "Discusión oficial ENOS",
       "estado_consulta": "sitio_accesible_fecha_aviso_no_verificada",
-      "ultima_consulta_utc": "2026-12-26T18:15:05+00:00",
+      "ultima_consulta_utc": "2026-12-27T18:32:32+00:00",
       "fecha_ultimo_documento": null,
       "ultimo_documento": null,
       "error": null,
@@ -43,7 +43,7 @@
       "url": "https://www.senamhi.gob.pe/main.php?dp=lambayeque&p=aviso-meteorologico-vigente",
       "tipo": "Portal de avisos regionales; vigencia de cada aviso no inferida",
       "estado_consulta": "consulta_fallida",
-      "ultima_consulta_utc": "2026-12-26T18:15:05+00:00",
+      "ultima_consulta_utc": "2026-12-27T18:32:32+00:00",
       "fecha_ultimo_documento": null,
       "ultimo_documento": null,
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.senamhi.gob.pe', port=443): Max retries exceeded with url: /main.php?dp=lambayeque&p=aviso-meteorologico-vigente (Caused by Connec",
@@ -58,12 +58,12 @@
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/",
       "tipo": "Escenarios de riesgo; su edición se consulta en el documento",
       "estado_consulta": "cambio_html_requiere_lectura",
-      "ultima_consulta_utc": "2026-12-26T18:15:05+00:00",
+      "ultima_consulta_utc": "2026-12-27T18:32:32+00:00",
       "fecha_ultimo_documento": null,
       "ultimo_documento": null,
       "error": null,
       "respuesta_http": 200,
-      "huella_sha256_html": "afd712d55b6e697dd1fd38a913ad0d2871d03771574dc5c9fa2b7b60a8f661e6",
+      "huella_sha256_html": "b6d8d7a68f04b6933032a9ed6fbffa69390dc0441d445f5b7336917f61fa3a05",
       "cambio_html_desde_ultima_consulta": true,
       "no_equivale_a_pronostico_local": true,
       "url_alternativa_oficial": null
